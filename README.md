@@ -41,19 +41,6 @@ Gym Lovers: Features muscular Loki sitting on the End-of-Time throne struggling 
 
 Mute / Exit Trap: Triggers a Virus Intervention → Data Breach Vortex → Diaper Containment finale (DATA LEAK CAN ONLY BE PREVENTED BY DIAPERS).
 
-Getting Started
-
-No build tools, package managers, or external audio files are required.
-
-Clone or download this repository:
-
-git clone https://github.com/<your-username>/<your-repo-name>.git
-
-
-Open index.html directly in any modern desktop or mobile web browser (Chrome, Edge, Firefox, Safari).
-
-Click anywhere on the page to unlock Web Audio synthesis and begin the disaster.
-
 Tech Stack
 
 HTML5 & Vanilla JavaScript
