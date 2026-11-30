@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>FlipZone.in — UXpected Disaster: Avengers Doomsday Edition</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <!-- YouTube IFrame Player API for Direct Category Soundtrack Playback -->
+  <script src="https://www.youtube.com/iframe_api"></script>
   <!-- Google Fonts: Inter, Bangers & Orbitron -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -471,30 +474,67 @@
           type="button"
           onclick="startOtpChallenge()"
           class="meme-sticker group w-60 sm:w-64 bg-white p-3 rounded-3xl border-4 border-yellow-400 -rotate-3 hover:rotate-0 hover:scale-105 active:scale-95 transition transform">
-          <div class="w-full h-44 rounded-2xl overflow-hidden bg-red-600 flex items-center justify-center relative">
-            <img
-              src="https://sl.bing.net/bOLhRuiSguW"
-              alt="OH YEAH Meme Sticker"
-              class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
-            />
-            <!-- Fallback Kool-Aid Man Brick-Smash Sticker SVG -->
-            <div class="hidden w-full h-full bg-gradient-to-br from-amber-500 via-red-600 to-yellow-400 flex flex-col items-center justify-center p-2">
-              <svg viewBox="0 0 180 140" class="w-full h-full">
-                <!-- Smashed Bricks -->
-                <rect x="8" y="12" width="34" height="18" rx="3" fill="#991b1b" stroke="#fef08a" stroke-width="2" transform="rotate(-18 25 20)" />
-                <rect x="136" y="14" width="34" height="18" rx="3" fill="#991b1b" stroke="#fef08a" stroke-width="2" transform="rotate(20 150 22)" />
-                <rect x="12" y="104" width="36" height="18" rx="3" fill="#991b1b" stroke="#fef08a" stroke-width="2" transform="rotate(14 28 112)" />
-                <rect x="132" y="102" width="36" height="18" rx="3" fill="#991b1b" stroke="#fef08a" stroke-width="2" transform="rotate(-15 150 110)" />
-                <!-- Big Smiling Pitcher -->
-                <circle cx="90" cy="70" r="44" fill="#ef4444" stroke="#ffffff" stroke-width="4" />
-                <ellipse cx="90" cy="34" rx="34" ry="8" fill="#fca5a5" stroke="#ffffff" stroke-width="2" />
-                <circle cx="76" cy="60" r="5" fill="#09090b" />
-                <circle cx="104" cy="60" r="5" fill="#09090b" />
-                <path d="M68 74 Q90 98 112 74" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" />
-                <text x="90" y="132" text-anchor="middle" fill="#fef08a" stroke="#000" stroke-width="1" font-family="Bangers, cursive" font-size="26">OH YEAH!</text>
-              </svg>
-            </div>
+          <div class="w-full h-44 rounded-2xl overflow-hidden bg-amber-100 flex items-center justify-center relative">
+            <!-- Iconic Kool-Aid Man Smashing Through Brick Wall "OH YEAH!" Meme SVG -->
+            <svg viewBox="0 0 220 175" class="w-full h-full">
+              <!-- Brick Wall Background -->
+              <rect width="220" height="175" fill="#991b1b" />
+              <g stroke="#fca5a5" stroke-width="2" opacity="0.65">
+                <line x1="0" y1="28" x2="220" y2="28" />
+                <line x1="0" y1="56" x2="220" y2="56" />
+                <line x1="0" y1="84" x2="220" y2="84" />
+                <line x1="0" y1="112" x2="220" y2="112" />
+                <line x1="0" y1="140" x2="220" y2="140" />
+                <line x1="44" y1="0" x2="44" y2="28" />
+                <line x1="110" y1="0" x2="110" y2="28" />
+                <line x1="176" y1="0" x2="176" y2="28" />
+                <line x1="22" y1="28" x2="22" y2="56" />
+                <line x1="198" y1="28" x2="198" y2="56" />
+                <line x1="44" y1="112" x2="44" y2="140" />
+                <line x1="176" y1="112" x2="176" y2="140" />
+              </g>
+
+              <!-- Jagged Explosion Hole in Brick Wall -->
+              <polygon
+                points="110,8 144,24 186,18 176,54 206,82 174,108 188,144 142,138 110,156 78,138 32,144 46,108 14,82 44,54 34,18 76,24"
+                fill="#fef08a"
+                stroke="#ffffff"
+                stroke-width="3"
+              />
+
+              <!-- Flying Smashed Bricks -->
+              <rect x="10" y="12" width="28" height="14" rx="2" fill="#b91c1c" stroke="#fef08a" stroke-width="1.5" transform="rotate(-24 24 19)" />
+              <rect x="180" y="14" width="28" height="14" rx="2" fill="#b91c1c" stroke="#fef08a" stroke-width="1.5" transform="rotate(26 194 21)" />
+              <rect x="8" y="126" width="26" height="14" rx="2" fill="#b91c1c" stroke="#fef08a" stroke-width="1.5" transform="rotate(18 21 133)" />
+              <rect x="184" y="124" width="26" height="14" rx="2" fill="#b91c1c" stroke="#fef08a" stroke-width="1.5" transform="rotate(-20 197 131)" />
+
+              <!-- Kool-Aid Man Pitcher Handle -->
+              <path d="M148 56 C174 56, 174 104, 146 104" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round" />
+              <path d="M148 56 C174 56, 174 104, 146 104" fill="none" stroke="#fecaca" stroke-width="3" stroke-linecap="round" />
+
+              <!-- Kool-Aid Man Round Glass Pitcher Body -->
+              <circle cx="110" cy="80" r="46" fill="#ef4444" stroke="#ffffff" stroke-width="4" />
+              <!-- Pitcher Rim & Pouring Spout -->
+              <path d="M66 44 L76 34 L144 34 L152 44 Z" fill="#fca5a5" stroke="#ffffff" stroke-width="2.5" />
+              <!-- Glass Reflection Highlight -->
+              <path d="M78 52 Q72 74 78 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.75" />
+
+              <!-- Raised Fists Bursting Out -->
+              <circle cx="54" cy="84" r="13" fill="#ef4444" stroke="#ffffff" stroke-width="2.5" />
+              <circle cx="166" cy="84" r="13" fill="#ef4444" stroke="#ffffff" stroke-width="2.5" />
+
+              <!-- Iconic Happy Eyes & Huge Grin -->
+              <circle cx="95" cy="66" r="6" fill="#09090b" />
+              <circle cx="93" cy="64" r="2" fill="#ffffff" />
+              <circle cx="125" cy="66" r="6" fill="#09090b" />
+              <circle cx="123" cy="64" r="2" fill="#ffffff" />
+              <path d="M84 82 Q110 112 136 82" fill="#ffffff" stroke="#7f1d1d" stroke-width="3.5" stroke-linecap="round" />
+
+              <!-- Bold Impact Meme Caption: OH YEAH! -->
+              <text x="110" y="162" text-anchor="middle" font-family="Impact, Bangers, sans-serif" font-size="38" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="3.5">
+                OH YEAH!
+              </text>
+            </svg>
           </div>
           <div class="mt-2 bg-gradient-to-r from-emerald-600 to-green-500 text-white font-comic text-2xl sm:text-3xl py-1.5 rounded-2xl tracking-wider shadow">
             OH YEAH! 💥
@@ -687,8 +727,7 @@
           <button type="button" onclick="navigateCategory('sports')" class="px-3.5 py-1.5 rounded-full bg-slate-800 hover:bg-emerald-800 text-white font-black text-xs border border-emerald-500/40">
             ⚽ Sports
           </button>
-          <!-- NEW GYM LOVERS CATEGORY -->
-          <button type="button" onclick="navigateCategory('gymlovers')" class="px-4 py-1.5 rounded-full bg-gradient-to-r from-emerald-500 to-yellow-400 hover:from-emerald-400 hover:to-yellow-300 text-slate-950 font-black text-xs border-2 border-white shadow-[0_0_15px_rgba(16,185,129,0.8)]">
+          <button type="button" onclick="navigateCategory('gymlovers')" class="px-3.5 py-1.5 rounded-full bg-emerald-900 hover:bg-emerald-700 text-yellow-300 font-black text-xs border border-yellow-400">
             💪 Gym Lovers
           </button>
         </div>
@@ -1436,7 +1475,22 @@
   </div>
 
   <!-- Floating Toast Notification -->
-  <div id="toast-box" class="hidden fixed bottom-5 right-5 z-[96] bg-slate-950 text-yellow-300 border-2 border-emerald-400 px-4 py-3 rounded-2xl shadow-2xl font-black text-xs sm:text-sm max-w-xs">
+  <div id="toast-box" class="hidden fixed bottom-20 right-4 z-[96] bg-slate-950 text-yellow-300 border-2 border-emerald-400 px-4 py-3 rounded-2xl shadow-2xl font-black text-xs sm:text-sm max-w-xs">
+  </div>
+
+  <!-- Clean Audio Status Pill (No YouTube Link or Error Box Displayed) -->
+  <button
+    id="audio-status-pill"
+    type="button"
+    onclick="forceResumeActiveAudio()"
+    class="hidden fixed bottom-4 right-4 z-50 bg-slate-950/95 hover:bg-emerald-950 text-yellow-300 border-2 border-emerald-400 px-3.5 py-2 rounded-2xl shadow-[0_0_20px_rgba(16,185,129,0.6)] flex items-center gap-2 text-xs font-doom font-black">
+    <span id="audio-status-icon" class="animate-pulse">🎵</span>
+    <span id="audio-status-label">PLAYING AUDIO</span>
+  </button>
+
+  <!-- Background YouTube Container (Only Activated on HTTP/HTTPS Hosts; Hidden From UI) -->
+  <div id="yt-player-dock" aria-hidden="true" class="fixed -left-[9999px] -top-[9999px] w-[200px] h-[200px] opacity-0 pointer-events-none overflow-hidden">
+    <div id="yt-api-target" class="w-full h-full"></div>
   </div>
 
   <!-- ===================================================================== -->
@@ -1444,1048 +1498,866 @@
   <!-- ===================================================================== -->
   <script>
     // =========================================================================
-    // 1. GLOBAL STATE & TIMERS
+    // 1. GLOBAL STATE & WEB AUDIO SYNTHESIZER
     // =========================================================================
     let audioCtx = null;
     let totalClicks = 0;
-    let currentThemeIndex = 0;
-    const TOTAL_THEMES = 6;
-    let autoThemeTimer = null;
+    let currentPatternIdx = 0;
 
-    // 5-Finger Infinity Gauntlet 5-Second Watch State
-    let gauntletRemainingSeconds = 5;
-    let gauntletWatchTimer = null;
-    let gauntletPremiumHideTimer = null;
+    // Gauntlet 5-Second Watch State
+    let gauntletFingersRemaining = 5;
 
-    // 4-Corner Avengers Special-Character OTP State
-    let currentOtpCode = '';
-    let otpTimers = [];
-    let otpContinuousSoundInterval = null;
-    let currentTimelineNumber = 616;
-
-    // Scarlet Witch Premium Pop-up State
-    let scarletWitchTimer = null;
-    let scarletWitchCountdownInterval = null;
-    let scarletNoDodgeInterval = null;
-    let scarletNoStabilizeTimer = null;
-    let isScarletNoStable = false;
-
-    // Entry "NO" Button State
-    let originalNoButtonHTML = '';
-    let originalNoButtonClass = '';
+    // Entry Screen Grumpy Cat Roam State
+    let noButtonIsRoaming = false;
+    let noButtonMorphed = false;
     let noRoamInterval = null;
     let noRoamTimeout = null;
-    let isNoRoaming = false;
 
-    // Water Tank State (Manual pumping on every OH YEAH! click)
-    let waterRound = 1;
-    let waterLevel = 0;
-    let isTankPausedForTired = false;
-    let waterBtnDodgeInterval = null;
+    // 4-Corner Avengers Special-Character OTP State
+    let currentTimelineNumber = 616;
+    let generatedOtpCode = '@#$%';
+    let otpRevealTimers = [];
+    let otpSoundMixInterval = null;
 
-    // Store & Interstitial Timers
+    // Stage 2 Manual Water Tank State
+    let waterStage = 1; // 1 = normal (220px), 2 = 2X expanded (440px)
+    let waterFillPercent = 0;
+    let waterExpanding = false;
+    let waterBtnDodging = false;
+
+    // Storefront, Category & Audio State
     let currentCategory = 'home';
-    let cursedCart = [];
-    let pendingAction = null;
-    let subconsciousInterval = null;
+    let pendingCategory = 'home';
+    let cursedCartItems = [];
+    let feelingIndex = 0;
+    const feelingsList = [
+      'Doomed 😵',
+      'Trapped in Earth-616 🕸️',
+      'Sweating Like Loki 💪',
+      'Blinded by Foundation 💄',
+      'Financially Ruined 💸',
+      'Needs Containment Diapers 🧷'
+    ];
+
+    let isCategorySongPlaying = false;
+    let activeSongCategory = null;
+    let pendingSongCategory = null;
+    let ytPlayer = null;
+    let ytApiReady = false;
+    let currentSongMirrorIdx = 0;
+    let ytAutoplayWatchdog = null;
+
+    let isPoliceSirenPlaying = false;
+    let policeSirenInterval = null;
+    let policeSirenOsc1 = null;
+    let policeSirenOsc2 = null;
+    let policeSirenGain = null;
+
+    // Escalating CAPTCHA State
+    let captchaAttempts = 0;
+    let captchaSelectedIndices = new Set();
+    let currentCaptchaChallenge = null;
+
+    // Scarlet Witch Premium Modal State
+    let scarletCountdownInterval = null;
+    let scarletSecondsLeft = 30;
+    let scarletNoStabilized = false;
+
+    // Interstitial Timers
     let jumpscareTimeout = null;
     let thanosTimeout = null;
-    let cartoonTimeout = null;
     let droughtTimeout = null;
-    let virusRedirectTimer = null;
-    let doomReturnTimer = null;
+    let cartoonTimeout = null;
+    let doomReturnInterval = null;
 
-    // Escalating Doomsday CAPTCHA State
-    let captchaAttempts = 0;
-    let captchaTotalClicks = 0;
-    let lastCaptchaIndex = -1;
-    let activeCaptcha = null;
-    let selectedCaptchaTiles = new Set();
-
-    // =========================================================================
-    // 2. SPIDER CURSOR, WEB-BLASTS, BLINKING EYE TRACKING & EXIT GUARD
-    // =========================================================================
-    window.spawnSpiderWebBlast = function spawnSpiderWebBlast(x, y) {
+    function ensureAudioContext() {
       try {
-        const layer = document.getElementById('web-blast-layer');
-        if (!layer) return;
-
-        const posX = typeof x === 'number' && x > 0 ? x : window.innerWidth / 2;
-        const posY = typeof y === 'number' && y > 0 ? y : window.innerHeight / 2;
-
-        const blast = document.createElement('div');
-        blast.className = 'fixed pointer-events-none web-blast-anim';
-        blast.style.left = `${posX}px`;
-        blast.style.top = `${posY}px`;
-        blast.innerHTML = `
-          <svg viewBox="0 0 120 120" class="w-28 h-28 drop-shadow-[0_0_10px_rgba(255,255,255,0.9)]">
-            <g stroke="#f8fafc" stroke-width="2" fill="none" opacity="0.9">
-              <line x1="60" y1="60" x2="60" y2="4" />
-              <line x1="60" y1="60" x2="100" y2="20" />
-              <line x1="60" y1="60" x2="116" y2="60" />
-              <line x1="60" y1="60" x2="100" y2="100" />
-              <line x1="60" y1="60" x2="60" y2="116" />
-              <line x1="60" y1="60" x2="20" y2="100" />
-              <line x1="60" y1="60" x2="4" y2="60" />
-              <line x1="60" y1="60" x2="20" y2="20" />
-              <polygon points="60,42 73,47 78,60 73,73 60,78 47,73 42,60 47,47" stroke="#ef4444" />
-              <polygon points="60,24 85,35 96,60 85,85 60,96 35,85 24,60 35,35" />
-              <polygon points="60,8 97,23 112,60 97,97 60,112 23,97 8,60 23,23" stroke="#10b981" />
-            </g>
-          </svg>
-        `;
-        layer.appendChild(blast);
-        setTimeout(() => blast.remove(), 680);
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) {
+            audioCtx = new AudioContextClass();
+          }
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
       } catch (err) {
-        // Ignore DOM cleanup edge cases
+        // Ignore audio autoplay block until next gesture
+      }
+    }
+
+    function playTone(freq, type, duration, gainVal, slideToFreq) {
+      ensureAudioContext();
+      if (!audioCtx) return;
+      try {
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type || 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        if (slideToFreq) {
+          osc.frequency.exponentialRampToValueAtTime(Math.max(20, slideToFreq), now + duration);
+        }
+        gain.gain.setValueAtTime(gainVal || 0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + duration);
+      } catch (e) {
+        // Safe fallback
+      }
+    }
+
+    function playWebThwipSound() {
+      playTone(920, 'triangle', 0.14, 0.12, 240);
+    }
+
+    function playCatMeowSound() {
+      playTone(620, 'sawtooth', 0.24, 0.14, 340);
+    }
+
+    function playRandomClickSound() {
+      const sounds = [
+        () => playTone(520, 'sawtooth', 0.22, 0.12, 310), // Cat meow
+        () => playTone(190, 'square', 0.18, 0.12, 130),   // Dog bark
+        () => playTone(140, 'sawtooth', 0.35, 0.13, 105), // Cow moo
+        () => playTone(740, 'triangle', 0.16, 0.12, 460), // Duck quack
+        () => playTone(1150, 'sine', 0.15, 0.11, 880)     // Bird chirp
+      ];
+      const fn = sounds[Math.floor(Math.random() * sounds.length)];
+      fn();
+    }
+
+    function playCaptchaEscalationSound() {
+      captchaAttempts += 1;
+      const baseFreq = Math.min(1800, 285 + captchaAttempts * 75);
+      const meter = document.getElementById('captcha-annoyance-meter');
+      if (meter) {
+        meter.textContent = `Siren: ${baseFreq}Hz`;
+      }
+      playTone(baseFreq, 'sawtooth', 0.28, 0.18, baseFreq * 1.25);
+    }
+
+    function playDoomTwoFingerBlockSound() {
+      playTone(110, 'sawtooth', 0.65, 0.22, 55);
+      setTimeout(() => playTone(880, 'square', 0.35, 0.16, 220), 120);
+    }
+
+    // =========================================================================
+    // 2. SPIDER CURSOR, WEB BLASTS, EYE TRACKING & 2-SEC PATTERN CYCLER
+    // =========================================================================
+    function spawnSpiderWebBlast(x, y) {
+      const layer = document.getElementById('web-blast-layer');
+      if (!layer) return;
+
+      const el = document.createElement('div');
+      el.className = 'web-blast-anim fixed pointer-events-none';
+      el.style.left = `${x}px`;
+      el.style.top = `${y}px`;
+      el.innerHTML = `
+        <svg viewBox="0 0 120 120" class="w-24 h-24">
+          <g stroke="#f8fafc" stroke-width="2" fill="none" opacity="0.9">
+            <line x1="60" y1="60" x2="60" y2="4" />
+            <line x1="60" y1="60" x2="108" y2="24" />
+            <line x1="60" y1="60" x2="116" y2="76" />
+            <line x1="60" y1="60" x2="84" y2="114" />
+            <line x1="60" y1="60" x2="36" y2="114" />
+            <line x1="60" y1="60" x2="4" y2="76" />
+            <line x1="60" y1="60" x2="12" y2="24" />
+            <polygon points="60,42 74,49 77,65 67,76 53,76 43,65 46,49" />
+            <polygon points="60,24 88,37 95,69 75,93 45,93 25,69 32,37" />
+            <polygon points="60,8 103,27 112,74 82,110 38,110 8,74 17,27" />
+          </g>
+        </svg>
+      `;
+      layer.appendChild(el);
+      setTimeout(() => {
+        if (el.parentNode) el.parentNode.removeChild(el);
+      }, 680);
+    }
+
+    if (window.__doomGlobalClickHandler) {
+      document.removeEventListener('click', window.__doomGlobalClickHandler);
+    }
+    window.__doomGlobalClickHandler = function (e) {
+      totalClicks += 1;
+      spawnSpiderWebBlast(e.clientX, e.clientY);
+      playWebThwipSound();
+
+      const captchaModal = document.getElementById('captcha-modal');
+      if (captchaModal && !captchaModal.classList.contains('hidden')) {
+        playCaptchaEscalationSound();
+      } else if (!isCategorySongPlaying && !isPoliceSirenPlaying) {
+        playRandomClickSound();
       }
     };
+    document.addEventListener('click', window.__doomGlobalClickHandler);
 
-    document.addEventListener('mousemove', (e) => {
+    document.addEventListener('mousemove', function (e) {
       const spider = document.getElementById('spider-cursor');
       if (spider) {
         spider.style.left = `${e.clientX}px`;
         spider.style.top = `${e.clientY}px`;
       }
 
-      const pupilGroup = document.getElementById('eye-pupil-group');
-      if (pupilGroup) {
-        const dx = ((e.clientX / Math.max(1, window.innerWidth)) - 0.5) * 16;
+      const pupil = document.getElementById('eye-pupil-group');
+      if (pupil) {
+        const dx = ((e.clientX / Math.max(1, window.innerWidth)) - 0.5) * 18;
         const dy = ((e.clientY / Math.max(1, window.innerHeight)) - 0.5) * 8;
-        pupilGroup.setAttribute('transform', `translate(${dx.toFixed(1)}, ${dy.toFixed(1)})`);
+        pupil.setAttribute('transform', `translate(${dx.toFixed(1)}, ${dy.toFixed(1)})`);
       }
     });
 
-    window.addEventListener('beforeunload', (e) => {
+    window.addEventListener('beforeunload', function (e) {
       e.preventDefault();
       e.returnValue = 'DO NOT LEAVE THIS WEBPAGE — DOOM IS WATCHING!';
-      return e.returnValue;
     });
 
-    // =========================================================================
-    // 3. WEB AUDIO API SYNTHESIZER (ANIMAL, WEB, GAUNTLET, CAPTCHA & ALARM FX)
-    // =========================================================================
-    function ensureAudioContext() {
-      if (!audioCtx) {
-        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        if (AudioContextClass) {
-          audioCtx = new AudioContextClass();
+    function startTwoSecondPatternCycler() {
+      setInterval(() => {
+        currentPatternIdx = (currentPatternIdx + 1) % 6;
+        for (let i = 0; i < 6; i++) {
+          document.body.classList.remove(`doom-pattern-${i}`, `ui-theme-${i}`);
         }
-      }
-      if (audioCtx && audioCtx.state === 'suspended') {
-        audioCtx.resume().catch(() => {});
-      }
-    }
-
-    function playSpiderWebThwip() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(920, now);
-        osc.frequency.exponentialRampToValueAtTime(240, now + 0.11);
-        gain.gain.setValueAtTime(0.14, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start(now);
-        osc.stop(now + 0.13);
-      } catch (err) {}
-    }
-
-    function playCatMeowSound() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = 'sawtooth';
-        osc.frequency.setValueAtTime(420, now);
-        osc.frequency.exponentialRampToValueAtTime(760, now + 0.14);
-        osc.frequency.exponentialRampToValueAtTime(340, now + 0.36);
-        gain.gain.setValueAtTime(0.16, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.38);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start(now);
-        osc.stop(now + 0.4);
-      } catch (err) {}
-    }
-
-    function playRandomAnimalOrChaosSound() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        const animalType = Math.floor(Math.random() * 7);
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-
-        if (animalType === 0) {
-          // Angry Cat Meow
-          playCatMeowSound();
-          return;
-        } else if (animalType === 1) {
-          // Screaming Goat Bleat
-          osc.type = 'sawtooth';
-          osc.frequency.setValueAtTime(310, now);
-          osc.frequency.linearRampToValueAtTime(440, now + 0.08);
-          osc.frequency.linearRampToValueAtTime(370, now + 0.16);
-          osc.frequency.linearRampToValueAtTime(460, now + 0.24);
-          osc.frequency.exponentialRampToValueAtTime(260, now + 0.35);
-          gain.gain.setValueAtTime(0.15, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
-        } else if (animalType === 2) {
-          // Duck Quack
-          osc.type = 'square';
-          osc.frequency.setValueAtTime(520, now);
-          osc.frequency.exponentialRampToValueAtTime(240, now + 0.16);
-          gain.gain.setValueAtTime(0.14, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
-        } else if (animalType === 3) {
-          // Cow Moo
-          osc.type = 'sawtooth';
-          osc.frequency.setValueAtTime(135, now);
-          osc.frequency.linearRampToValueAtTime(165, now + 0.2);
-          osc.frequency.linearRampToValueAtTime(125, now + 0.42);
-          gain.gain.setValueAtTime(0.18, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.44);
-        } else if (animalType === 4) {
-          // Pig Oink
-          osc.type = 'sawtooth';
-          osc.frequency.setValueAtTime(210, now);
-          osc.frequency.exponentialRampToValueAtTime(390, now + 0.12);
-          osc.frequency.exponentialRampToValueAtTime(170, now + 0.22);
-          gain.gain.setValueAtTime(0.16, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
-        } else if (animalType === 5) {
-          // Dog Bark
-          osc.type = 'triangle';
-          osc.frequency.setValueAtTime(280, now);
-          osc.frequency.exponentialRampToValueAtTime(540, now + 0.06);
-          osc.frequency.exponentialRampToValueAtTime(160, now + 0.15);
-          gain.gain.setValueAtTime(0.2, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
-        } else {
-          // Frog Ribbit
-          osc.type = 'square';
-          osc.frequency.setValueAtTime(160, now);
-          osc.frequency.exponentialRampToValueAtTime(490, now + 0.14);
-          gain.gain.setValueAtTime(0.13, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
-        }
-
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start(now);
-        osc.stop(now + 0.45);
-      } catch (err) {}
-    }
-
-    function playBubbleSound(levelPercent, roundNum) {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = 'sine';
-        const startFreq = (roundNum === 1 ? 260 : 380) + levelPercent * 5;
-        osc.frequency.setValueAtTime(startFreq, now);
-        osc.frequency.exponentialRampToValueAtTime(startFreq + 260, now + 0.18);
-        gain.gain.setValueAtTime(0.2, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start(now);
-        osc.stop(now + 0.21);
-      } catch (err) {}
-    }
-
-    function playCaptchaEscalationSound() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        captchaTotalClicks += 1;
-        const now = audioCtx.currentTime;
-        const osc1 = audioCtx.createOscillator();
-        const osc2 = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        const waveforms = ['sawtooth', 'square', 'triangle', 'sine'];
-        osc1.type = waveforms[captchaTotalClicks % waveforms.length];
-        osc2.type = waveforms[(captchaTotalClicks + 1) % waveforms.length];
-
-        const linearFreq = Math.min(2400, 220 + captchaTotalClicks * 65);
-        const detuneFreq = linearFreq * (1.14 + (captchaTotalClicks % 5) * 0.08);
-        const linearVol = Math.min(0.42, 0.1 + captchaTotalClicks * 0.02);
-
-        osc1.frequency.setValueAtTime(linearFreq, now);
-        osc1.frequency.linearRampToValueAtTime(linearFreq + 150, now + 0.22);
-        osc2.frequency.setValueAtTime(detuneFreq, now);
-        osc2.frequency.linearRampToValueAtTime(Math.max(120, detuneFreq - 100), now + 0.22);
-
-        gain.gain.setValueAtTime(linearVol, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
-
-        osc1.connect(gain);
-        osc2.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc1.start(now);
-        osc2.start(now);
-        osc1.stop(now + 0.25);
-        osc2.stop(now + 0.25);
-
-        const meterEl = document.getElementById('captcha-annoyance-meter');
-        if (meterEl) {
-          meterEl.textContent = `Siren: ${Math.round(linearFreq)}Hz`;
-        }
-      } catch (err) {}
-    }
-
-    function playJumpscareShriek() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        [520, 760, 1140].forEach((freq, idx) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = idx % 2 === 0 ? 'sawtooth' : 'square';
-          osc.frequency.setValueAtTime(freq, now);
-          osc.frequency.exponentialRampToValueAtTime(freq * 1.65, now + 0.45);
-          osc.frequency.exponentialRampToValueAtTime(180, now + 1.1);
-          gain.gain.setValueAtTime(0.22, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 1.15);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(now);
-          osc.stop(now + 1.2);
-        });
-      } catch (err) {}
-    }
-
-    function playDoomTwoFingerBlockSound() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = 'sawtooth';
-        osc.frequency.setValueAtTime(190, now);
-        osc.frequency.exponentialRampToValueAtTime(62, now + 0.75);
-        gain.gain.setValueAtTime(0.3, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.8);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start(now);
-        osc.stop(now + 0.82);
-      } catch (err) {}
-    }
-
-    function playVirusAlarm() {
-      try {
-        ensureAudioContext();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        for (let i = 0; i < 4; i++) {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = 'sawtooth';
-          const t = now + i * 0.22;
-          osc.frequency.setValueAtTime(i % 2 === 0 ? 880 : 580, t);
-          gain.gain.setValueAtTime(0.24, t);
-          gain.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(t);
-          osc.stop(t + 0.21);
-        }
-      } catch (err) {}
-    }
-
-    // =========================================================================
-    // 4. AUTO-CYCLING 2-SEC AVENGERS, DR. STRANGE & DOOMSDAY PATTERNS
-    // =========================================================================
-    function startAutoThemeCycle() {
-      clearInterval(autoThemeTimer);
-      autoThemeTimer = setInterval(() => {
-        document.body.classList.remove(`ui-theme-${currentThemeIndex}`);
-        document.body.classList.remove(`doom-pattern-${currentThemeIndex}`);
-        currentThemeIndex = (currentThemeIndex + 1) % TOTAL_THEMES;
-        document.body.classList.add(`ui-theme-${currentThemeIndex}`);
-        document.body.classList.add(`doom-pattern-${currentThemeIndex}`);
+        document.body.classList.add(`doom-pattern-${currentPatternIdx}`, `ui-theme-${currentPatternIdx}`);
       }, 2000);
     }
 
     // =========================================================================
-    // 5. 5-FINGER INFINITY GAUNTLET 5-SEC WATCH + 5-SEC PREMIUM LINK TRIGGER
+    // 3. 5-FINGER INFINITY GAUNTLET 5-SECOND WATCH & SCARLET WITCH POP-UP
     // =========================================================================
-    function updateGauntletFingers(secondsLeft) {
-      const readout = document.getElementById('gauntlet-timer-readout');
-      const snapLabel = document.getElementById('gauntlet-snap-label');
-      const mindStone = document.getElementById('gauntlet-mind-stone');
-
-      if (readout) {
-        readout.textContent = `${secondsLeft}s / ${secondsLeft} FINGER${secondsLeft === 1 ? '' : 'S'}`;
-      }
-      if (snapLabel) {
-        snapLabel.textContent = secondsLeft === 1 ? '1 FINGER LEFT!' : `${secondsLeft} FINGERS LEFT`;
-      }
-      if (mindStone) {
-        mindStone.setAttribute('fill', secondsLeft === 1 ? '#ef4444' : '#fef08a');
-      }
-
-      // Fingers 1..5 represent seconds 5..1; curl down fingers as time ticks down
-      for (let i = 1; i <= 5; i++) {
-        const finger = document.getElementById(`gauntlet-finger-${i}`);
-        if (!finger) continue;
-        const fingerThreshold = 6 - i; // finger 1 = 5s, finger 2 = 4s, ..., finger 5 = 1s
-        if (secondsLeft >= fingerThreshold) {
-          finger.style.opacity = '1';
-          finger.style.transform = 'translateY(0px) scaleY(1)';
-        } else {
-          finger.style.opacity = '0.32';
-          finger.style.transform = 'translateY(14px) scaleY(0.72)';
-        }
-      }
-    }
-
     function startInfinityGauntletWatch() {
-      clearInterval(gauntletWatchTimer);
-      gauntletRemainingSeconds = 5;
-      updateGauntletFingers(gauntletRemainingSeconds);
+      setInterval(() => {
+        gauntletFingersRemaining -= 1;
+        if (gauntletFingersRemaining < 0) {
+          gauntletFingersRemaining = 5;
+        }
 
-      gauntletWatchTimer = setInterval(() => {
-        gauntletRemainingSeconds -= 1;
+        const readout = document.getElementById('gauntlet-timer-readout');
+        const snapLabel = document.getElementById('gauntlet-snap-label');
+        const mindStone = document.getElementById('gauntlet-mind-stone');
+        const banner = document.getElementById('gauntlet-premium-banner');
 
-        if (gauntletRemainingSeconds <= 0) {
-          const snapLabel = document.getElementById('gauntlet-snap-label');
-          const readout = document.getElementById('gauntlet-timer-readout');
-          const premiumBanner = document.getElementById('gauntlet-premium-banner');
-
-          if (snapLabel) snapLabel.textContent = '💥 SNAP! REPEAT!';
-          if (readout) readout.textContent = '0s / SNAP!';
-
-          // Reveal the Purchase Doomsday Premium link after every 5 seconds
-          if (premiumBanner) {
-            premiumBanner.classList.remove('hidden');
-            clearTimeout(gauntletPremiumHideTimer);
-            gauntletPremiumHideTimer = setTimeout(() => {
-              premiumBanner.classList.add('hidden');
-            }, 4200);
+        for (let f = 1; f <= 5; f++) {
+          const fingerEl = document.getElementById(`gauntlet-finger-${f}`);
+          if (!fingerEl) continue;
+          // Finger 1 = 5s, Finger 2 = 4s, Finger 3 = 3s, Finger 4 = 2s, Finger 5 = 1s
+          const fingerThreshold = 6 - f;
+          if (gauntletFingersRemaining >= fingerThreshold) {
+            fingerEl.style.opacity = '1';
+            fingerEl.style.transform = 'translateY(0px)';
+          } else {
+            fingerEl.style.opacity = '0.28';
+            fingerEl.style.transform = 'translateY(14px)';
           }
+        }
 
-          gauntletRemainingSeconds = 5;
-          setTimeout(() => updateGauntletFingers(5), 350);
+        if (gauntletFingersRemaining === 0) {
+          if (readout) readout.textContent = 'SNAP! 0s';
+          if (snapLabel) snapLabel.textContent = 'SNAP! PREMIUM!';
+          if (mindStone) mindStone.setAttribute('r', '17');
+          if (banner) banner.classList.remove('hidden');
         } else {
-          updateGauntletFingers(gauntletRemainingSeconds);
+          if (readout) readout.textContent = `${gauntletFingersRemaining}s / ${gauntletFingersRemaining} FINGERS`;
+          if (snapLabel) snapLabel.textContent = `${gauntletFingersRemaining} FINGER${gauntletFingersRemaining === 1 ? '' : 'S'} LEFT`;
+          if (mindStone) mindStone.setAttribute('r', '13');
         }
       }, 1000);
     }
 
-    // =========================================================================
-    // 6. SCARLET WITCH PREMIUM POP-UP (>70% SCREEN, 30s AUTO-QUIT, 10s NO LOCK)
-    // =========================================================================
     function openScarletWitchPremium() {
-      const overlay = document.getElementById('stage-scarlet-witch');
+      const modal = document.getElementById('stage-scarlet-witch');
+      const timerEl = document.getElementById('scarlet-auto-quit-timer');
+      const statusBadge = document.getElementById('scarlet-no-status-badge');
       const noBtn = document.getElementById('btn-scarlet-no');
-      const noBadge = document.getElementById('scarlet-no-status-badge');
-      const timerBadge = document.getElementById('scarlet-auto-quit-timer');
-      if (!overlay) return;
+      if (!modal) return;
 
-      overlay.classList.remove('hidden');
-      overlay.classList.add('flex');
-      playDoomTwoFingerBlockSound();
+      clearInterval(scarletCountdownInterval);
+      scarletSecondsLeft = 30;
+      scarletNoStabilized = false;
 
-      isScarletNoStable = false;
+      if (timerEl) timerEl.textContent = 'Auto-Quits in 30s!';
+      if (statusBadge) statusBadge.textContent = 'NO Unstable (10s)';
       if (noBtn) {
-        noBtn.style.transform = 'translate(0px, 0px)';
+        noBtn.style.position = 'relative';
+        noBtn.style.left = '0px';
+        noBtn.style.top = '0px';
         noBtn.textContent = 'NO 🏃‍♂️';
       }
 
-      // First 10 seconds: NO button continuously dodges so it cannot be clicked
-      clearInterval(scarletNoDodgeInterval);
-      scarletNoDodgeInterval = setInterval(() => {
-        if (!isScarletNoStable && noBtn) {
-          const rx = (Math.random() * 2 - 1) * 190;
-          const ry = (Math.random() * 2 - 1) * 70;
-          noBtn.style.transform = `translate(${rx}px, ${ry}px)`;
-        }
-      }, 280);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
 
-      // After 10 seconds: stabilize NO button so it becomes clickable
-      clearTimeout(scarletNoStabilizeTimer);
-      scarletNoStabilizeTimer = setTimeout(() => {
-        isScarletNoStable = true;
-        clearInterval(scarletNoDodgeInterval);
-        if (noBtn) {
-          noBtn.style.transform = 'translate(0px, 0px)';
-          noBtn.textContent = 'NO (Stable Now)';
-        }
-        if (noBadge) {
-          noBadge.textContent = 'NO Stabilized!';
-        }
-      }, 10000);
+      scarletCountdownInterval = setInterval(() => {
+        scarletSecondsLeft -= 1;
+        const elapsed = 30 - scarletSecondsLeft;
 
-      // 30-second auto-quit countdown if YES is not clicked
-      let secondsLeft = 30;
-      if (timerBadge) timerBadge.textContent = `Auto-Quits in ${secondsLeft}s!`;
-
-      clearInterval(scarletWitchCountdownInterval);
-      scarletWitchCountdownInterval = setInterval(() => {
-        secondsLeft -= 1;
-        if (timerBadge) {
-          timerBadge.textContent = `Auto-Quits in ${Math.max(0, secondsLeft)}s!`;
+        if (timerEl) {
+          timerEl.textContent = `Auto-Quits in ${Math.max(0, scarletSecondsLeft)}s!`;
         }
-        if (secondsLeft <= 0) {
+
+        if (elapsed >= 10 && !scarletNoStabilized) {
+          scarletNoStabilized = true;
+          if (statusBadge) statusBadge.textContent = 'NO Stabilized!';
+          if (noBtn) {
+            noBtn.style.position = 'relative';
+            noBtn.style.left = '0px';
+            noBtn.style.top = '0px';
+            noBtn.textContent = 'NO (Stable Now)';
+          }
+        }
+
+        if (scarletSecondsLeft <= 0) {
           closeScarletWitchPremium();
+          showToast('🔮 Scarlet Witch grew tired of waiting and closed the Darkhold offer!');
         }
       }, 1000);
-
-      clearTimeout(scarletWitchTimer);
-      scarletWitchTimer = setTimeout(() => {
-        closeScarletWitchPremium();
-      }, 30000);
-    }
-
-    function dodgeScarletNoButton() {
-      if (isScarletNoStable) return;
-      const noBtn = document.getElementById('btn-scarlet-no');
-      if (!noBtn) return;
-      const rx = (Math.random() * 2 - 1) * 210;
-      const ry = (Math.random() * 2 - 1) * 75;
-      noBtn.style.transform = `translate(${rx}px, ${ry}px)`;
-    }
-
-    function handleScarletNoClick() {
-      if (!isScarletNoStable) {
-        dodgeScarletNoButton();
-        showToast('🔮 Wanda warped the NO button! Wait until 10s for it to stabilize!');
-        return;
-      }
-      showToast('😎😎 Scarlet Witch spared Doctor Strange... for now.');
-      closeScarletWitchPremium();
-    }
-
-    function acceptScarletPremium() {
-      showToast('💎 Darkhold Doomsday Premium Activated! ₹99,999 charged to your Mind.');
-      closeScarletWitchPremium();
     }
 
     function closeScarletWitchPremium() {
-      clearTimeout(scarletWitchTimer);
-      clearInterval(scarletWitchCountdownInterval);
-      clearInterval(scarletNoDodgeInterval);
-      clearTimeout(scarletNoStabilizeTimer);
-
-      const overlay = document.getElementById('stage-scarlet-witch');
-      if (overlay) {
-        overlay.classList.add('hidden');
-        overlay.classList.remove('flex');
+      clearInterval(scarletCountdownInterval);
+      const modal = document.getElementById('stage-scarlet-witch');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
       }
     }
 
-    // =========================================================================
-    // 7. THOR ODIN-FORCE EARLY ESCAPE -> DOOM TWO-FINGER BLOCK -> HOME PAGE
-    // =========================================================================
-    function triggerThorEarlyEscape() {
-      playDoomTwoFingerBlockSound();
+    function dodgeScarletNoButton() {
+      if (scarletNoStabilized) return;
+      const noBtn = document.getElementById('btn-scarlet-no');
+      if (!noBtn) return;
+      const offsetX = Math.floor((Math.random() - 0.5) * 260);
+      const offsetY = Math.floor((Math.random() - 0.5) * 110);
+      noBtn.style.position = 'relative';
+      noBtn.style.left = `${offsetX}px`;
+      noBtn.style.top = `${offsetY}px`;
+      playTone(760, 'sawtooth', 0.12, 0.12, 420);
+    }
+
+    function acceptScarletPremium() {
       closeScarletWitchPremium();
-
-      const doomOverlay = document.getElementById('stage-doom-intercept');
-      const returnBar = document.getElementById('doom-return-bar');
-      if (!doomOverlay) return;
-
-      doomOverlay.classList.remove('hidden');
-      doomOverlay.classList.add('flex');
-
-      if (returnBar) {
-        returnBar.style.width = '100%';
-        setTimeout(() => {
-          returnBar.style.width = '0%';
-        }, 80);
-      }
-
-      clearTimeout(doomReturnTimer);
-      doomReturnTimer = setTimeout(() => {
-        doomOverlay.classList.add('hidden');
-        doomOverlay.classList.remove('flex');
-        resetEntireDemo();
-        showToast('🎭 Doctor Doom returned you to the FlipZone.in Home Page!');
-      }, 3200);
+      showGenericModal(
+        '🔮 DARKHOLD PREMIUM ACTIVATED!',
+        'Scarlet Witch has absorbed ₹99,999 from your Astral Wallet.\nDoctor Strange remains at 1 HP, and all product prices are now 3X more cursed!'
+      );
     }
 
-    // Global Click Listener: Spider Web Blast + Animal/CAPTCHA Audio
-    if (window.__doomGlobalClickHandler) {
-      document.removeEventListener('click', window.__doomGlobalClickHandler);
+    function handleScarletNoClick() {
+      if (!scarletNoStabilized) {
+        dodgeScarletNoButton();
+        return;
+      }
+      closeScarletWitchPremium();
+      showToast('😎😎 Wanda respected your patience after 10 seconds and spared Doctor Strange!');
     }
-    window.__doomGlobalClickHandler = (e) => {
-      totalClicks += 1;
-      if (typeof window.spawnSpiderWebBlast === 'function') {
-        window.spawnSpiderWebBlast(e.clientX, e.clientY);
-      }
-      if (typeof playSpiderWebThwip === 'function') {
-        playSpiderWebThwip();
-      }
-
-      const captchaModal = document.getElementById('captcha-modal');
-      if (captchaModal && !captchaModal.classList.contains('hidden')) {
-        playCaptchaEscalationSound();
-      } else {
-        playRandomAnimalOrChaosSound();
-      }
-    };
-    document.addEventListener('click', window.__doomGlobalClickHandler);
 
     // =========================================================================
-    // 8. STAGE 1: GRUMPY CAT "NO." 4.3-SECOND ROAMING RAMPAGE
+    // 4. STAGE 1: GRUMPY CAT 4.3-SECOND ROAMING & ENTRY GATE
     // =========================================================================
     function dodgeNoButton() {
-      const noBtn = document.getElementById('btn-no-meme');
-      if (!noBtn || isNoRoaming) return;
+      const btn = document.getElementById('btn-no-meme');
+      if (!btn || noButtonMorphed || noButtonIsRoaming) return;
 
-      isNoRoaming = true;
-      playCatMeowSound();
+      noButtonIsRoaming = true;
+      btn.style.position = 'fixed';
+      btn.style.zIndex = '70';
 
       const moveRandomly = () => {
-        const maxX = Math.min(220, window.innerWidth * 0.28);
-        const maxY = 120;
-        const rx = (Math.random() * 2 - 1) * maxX;
-        const ry = (Math.random() * 2 - 1) * maxY;
-        const rot = (Math.random() * 32 - 16);
-        noBtn.style.transform = `translate(${rx}px, ${ry}px) rotate(${rot}deg)`;
+        const maxX = Math.max(40, window.innerWidth - btn.offsetWidth - 24);
+        const maxY = Math.max(70, window.innerHeight - btn.offsetHeight - 24);
+        const rx = Math.floor(16 + Math.random() * (maxX - 16));
+        const ry = Math.floor(64 + Math.random() * (maxY - 64));
+        const rot = Math.floor((Math.random() - 0.5) * 34);
+        btn.style.left = `${rx}px`;
+        btn.style.top = `${ry}px`;
+        btn.style.transform = `rotate(${rot}deg) scale(1.04)`;
         playCatMeowSound();
       };
 
       moveRandomly();
       noRoamInterval = setInterval(moveRandomly, 260);
 
-      // Roam for 4.3 seconds to disturb the user, then morph into OH YEAH!
+      // Roam continuously for 4.3 seconds (> 4 sec minimum) before surrendering
       noRoamTimeout = setTimeout(() => {
         clearInterval(noRoamInterval);
-        isNoRoaming = false;
-        noBtn.style.transform = 'translate(0px, 0px) rotate(0deg)';
-        noBtn.innerHTML = `
-          <div class="p-4 text-center">
-            <div class="font-comic text-3xl text-yellow-300">OH YEAH! 💥</div>
-            <div class="text-xs font-bold text-white mt-1">(Grumpy Cat gave up. Enter OTP!)</div>
+        noButtonIsRoaming = false;
+        noButtonMorphed = true;
+        btn.style.position = 'relative';
+        btn.style.left = '0px';
+        btn.style.top = '0px';
+        btn.style.transform = 'rotate(0deg) scale(1)';
+        btn.innerHTML = `
+          <div class="w-full h-44 rounded-2xl bg-gradient-to-br from-emerald-500 to-yellow-400 flex flex-col items-center justify-center p-3 text-slate-950">
+            <div class="text-5xl mb-1">😹💥</div>
+            <div class="font-comic text-3xl">FINE! OH YEAH!</div>
+          </div>
+          <div class="mt-2 bg-emerald-600 text-white font-comic text-2xl sm:text-3xl py-1.5 rounded-2xl tracking-wider">
+            OH YEAH! 💥
           </div>
         `;
-        noBtn.className = 'meme-sticker w-60 sm:w-64 bg-gradient-to-b from-emerald-500 to-emerald-800 p-3 rounded-3xl border-4 border-yellow-300';
-        noBtn.onmouseover = null;
-        noBtn.onclick = () => startOtpChallenge();
       }, 4300);
     }
 
     function handleNoClick() {
-      dodgeNoButton();
-      showToast('😾 Grumpy Cat says NO! Catch him if you can...');
+      if (noButtonMorphed) {
+        startOtpChallenge();
+      } else {
+        dodgeNoButton();
+      }
     }
 
     // =========================================================================
-    // 8B. 4-CORNER AVENGERS SPECIAL-CHARACTER OTP & KANG TIMELINE LOGIC
+    // 5. STAGE 1B & 1C: 4-CORNER AVENGERS SPECIAL-CHARACTER OTP & KANG PAGE
     // =========================================================================
     function startOtpChallenge() {
-      clearInterval(noRoamInterval);
-      clearTimeout(noRoamTimeout);
-
-      document.getElementById('stage-entry').classList.add('hidden');
-      const otpStage = document.getElementById('stage-otp');
-      if (!otpStage) {
-        startWaterTransition();
-        return;
-      }
-      otpStage.classList.remove('hidden');
-      otpStage.classList.add('flex');
-
+      ensureAudioContext();
+      const stageEntry = document.getElementById('stage-entry');
+      const stageOtp = document.getElementById('stage-otp');
+      const inputEl = document.getElementById('otp-input-field');
+      const statusEl = document.getElementById('otp-reveal-status');
       const timelineBadge = document.getElementById('current-timeline-badge');
-      if (timelineBadge) timelineBadge.textContent = currentTimelineNumber;
 
-      // Pick 4 random special characters
+      if (stageEntry) stageEntry.classList.add('hidden');
+      if (stageOtp) {
+        stageOtp.classList.remove('hidden');
+        stageOtp.classList.add('flex');
+      }
+      if (timelineBadge) {
+        timelineBadge.textContent = String(currentTimelineNumber);
+      }
+      if (inputEl) {
+        inputEl.value = '';
+      }
+
+      // Clear any previous OTP timers
+      otpRevealTimers.forEach((t) => clearTimeout(t));
+      otpRevealTimers = [];
+      clearInterval(otpSoundMixInterval);
+
+      // Generate 4 special characters for Black Widow, Moon Knight, Iron Man, Hawkeye
       const specialPool = ['@', '#', '$', '%', '&', '*', '!', '?', '+'];
-      const shuffled = [...specialPool].sort(() => Math.random() - 0.5);
-      const chosenChars = shuffled.slice(0, 4);
-      currentOtpCode = chosenChars.join('');
-
-      const inputField = document.getElementById('otp-input-field');
-      if (inputField) inputField.value = '';
-
-      // Hide all 4 corner heroes first
-      otpTimers.forEach((t) => clearTimeout(t));
-      otpTimers = [];
+      const chars = [];
       for (let i = 0; i < 4; i++) {
-        const heroCard = document.getElementById(`otp-hero-${i}`);
+        const pick = specialPool[Math.floor(Math.random() * specialPool.length)];
+        chars.push(pick);
         const charSpan = document.getElementById(`otp-char-${i}`);
+        const heroCard = document.getElementById(`otp-hero-${i}`);
+        if (charSpan) charSpan.textContent = pick;
         if (heroCard) {
           heroCard.classList.add('hidden');
           heroCard.classList.remove('flex');
         }
-        if (charSpan) {
-          charSpan.textContent = chosenChars[i];
-        }
+      }
+      generatedOtpCode = chars.join('');
+
+      if (statusEl) {
+        statusEl.textContent = 'Heroes appearing in all 4 corners every 2 seconds...';
       }
 
-      // Pop up Black Widow, Moon Knight, Iron Man, and Hawkeye ONE BY ONE at intervals of 2 seconds!
+      // Pop up Black Widow (0s), Moon Knight (2s), Iron Man (4s), Hawkeye (6s)
       const heroNames = ['Black Widow (Top-Left)', 'Moon Knight (Top-Right)', 'Iron Man (Bottom-Left)', 'Hawkeye (Bottom-Right)'];
-      const statusEl = document.getElementById('otp-reveal-status');
-
-      chosenChars.forEach((_, idx) => {
-        const delayMs = idx * 2000;
-        const timerId = setTimeout(() => {
+      for (let idx = 0; idx < 4; idx++) {
+        const timer = setTimeout(() => {
           const heroCard = document.getElementById(`otp-hero-${idx}`);
           if (heroCard) {
             heroCard.classList.remove('hidden');
             heroCard.classList.add('flex');
           }
           if (statusEl) {
-            statusEl.textContent = `Hero ${idx + 1}/4 arrived: ${heroNames[idx]}!`;
+            statusEl.textContent = `${heroNames[idx]} revealed character #${idx + 1}!`;
           }
-          playSpiderWebThwip();
-        }, delayMs);
-        otpTimers.push(timerId);
-      });
+          playTone(440 + idx * 140, 'triangle', 0.25, 0.16, 660 + idx * 120);
+        }, idx * 2000);
+        otpRevealTimers.push(timer);
+      }
 
-      // Start continuous mix of different sounds until valid OTP is entered!
-      startContinuousOtpSoundMix();
+      // Continuous mix of different synthesized sounds until valid OTP is entered
+      otpSoundMixInterval = setInterval(() => {
+        const mixNotes = [261.6, 329.6, 392.0, 523.2, 659.2, 783.9];
+        const waveTypes = ['sine', 'triangle', 'sawtooth', 'square'];
+        const f = mixNotes[Math.floor(Math.random() * mixNotes.length)];
+        const w = waveTypes[Math.floor(Math.random() * waveTypes.length)];
+        playTone(f, w, 0.22, 0.1, f * 1.15);
+      }, 340);
     }
 
-    function startContinuousOtpSoundMix() {
-      stopContinuousOtpSoundMix();
-      otpContinuousSoundInterval = setInterval(() => {
-        playRandomAnimalOrChaosSound();
-      }, 420);
-    }
-
-    function stopContinuousOtpSoundMix() {
-      clearInterval(otpContinuousSoundInterval);
-      otpContinuousSoundInterval = null;
+    function stopOtpEffects() {
+      otpRevealTimers.forEach((t) => clearTimeout(t));
+      otpRevealTimers = [];
+      clearInterval(otpSoundMixInterval);
+      otpSoundMixInterval = null;
     }
 
     function appendOtpChar(ch) {
-      const input = document.getElementById('otp-input-field');
-      if (!input) return;
-      if (input.value.length < 4) {
-        input.value += ch;
+      const inputEl = document.getElementById('otp-input-field');
+      if (!inputEl) return;
+      if (inputEl.value.length < 4) {
+        inputEl.value += ch;
       }
     }
 
     function clearOtpInput() {
-      const input = document.getElementById('otp-input-field');
-      if (input) input.value = '';
+      const inputEl = document.getElementById('otp-input-field');
+      if (inputEl) inputEl.value = '';
     }
 
     function verifyOtpChallenge() {
-      const input = document.getElementById('otp-input-field');
-      const entered = input ? input.value.trim() : '';
+      const inputEl = document.getElementById('otp-input-field');
+      const entered = inputEl ? inputEl.value.trim() : '';
+      stopOtpEffects();
 
-      otpTimers.forEach((t) => clearTimeout(t));
-      otpTimers = [];
-      stopContinuousOtpSoundMix();
-
-      const otpStage = document.getElementById('stage-otp');
-      if (otpStage) {
-        otpStage.classList.add('hidden');
-        otpStage.classList.remove('flex');
+      const stageOtp = document.getElementById('stage-otp');
+      if (stageOtp) {
+        stageOtp.classList.add('hidden');
+        stageOtp.classList.remove('flex');
       }
 
-      if (entered === currentOtpCode) {
-        showToast('✅ Valid 4-Corner OTP! Proceeding to Multiverse Coolant Tank...');
+      if (entered === generatedOtpCode) {
+        showToast('✅ Avengers OTP Verified! Proceeding to Multiverse Coolant Chamber...');
         startWaterTransition();
       } else {
-        openKangTimelinePage();
-      }
-    }
-
-    function openKangTimelinePage() {
-      playDoomTwoFingerBlockSound();
-      const kangStage = document.getElementById('stage-kang');
-      if (kangStage) {
-        kangStage.classList.remove('hidden');
-        kangStage.classList.add('flex');
+        // Wrong OTP -> Kang ("The One Who Lives") page!
+        const stageKang = document.getElementById('stage-kang');
+        if (stageKang) {
+          stageKang.classList.remove('hidden');
+          stageKang.classList.add('flex');
+        }
+        playTone(150, 'sawtooth', 0.6, 0.2, 95);
       }
     }
 
     function changeCurrentTimeline() {
-      const kangStage = document.getElementById('stage-kang');
-      if (kangStage) {
-        kangStage.classList.add('hidden');
-        kangStage.classList.remove('flex');
+      currentTimelineNumber += Math.floor(111 + Math.random() * 777);
+      const stageKang = document.getElementById('stage-kang');
+      if (stageKang) {
+        stageKang.classList.add('hidden');
+        stageKang.classList.remove('flex');
       }
-      currentTimelineNumber += Math.floor(Math.random() * 19) + 1;
-      showToast(`⏳ Timeline Pruned! Switched to Earth-${currentTimelineNumber}. Watch the 4 corners again!`);
+      showToast(`⏳ Shifted to Timeline #${currentTimelineNumber}! Watch the 4 corners again...`);
       startOtpChallenge();
     }
 
     // =========================================================================
-    // 9. STAGE 2: MANUAL TWO-STAGE EXPANDING WATER TANK ("tired😁😁😁?")
+    // 6. STAGE 2: MANUAL 2X EXPANDING WATER CHAMBER ("tired😁😁😁?")
     // =========================================================================
     function startWaterTransition() {
-      clearInterval(noRoamInterval);
-      clearTimeout(noRoamTimeout);
-      stopContinuousOtpSoundMix();
+      waterStage = 1;
+      waterFillPercent = 0;
+      waterExpanding = false;
+      waterBtnDodging = false;
 
-      document.getElementById('stage-entry').classList.add('hidden');
-      const waterStage = document.getElementById('stage-water');
-      waterStage.classList.remove('hidden');
-      waterStage.classList.add('flex');
-
-      waterRound = 1;
-      waterLevel = 0;
-      isTankPausedForTired = false;
-
+      const stageWater = document.getElementById('stage-water');
       const circle = document.getElementById('water-circle');
-      circle.style.width = '220px';
-      circle.style.height = '220px';
-      circle.style.borderColor = '#34d399';
+      const w1 = document.getElementById('liquid-wave-1');
+      const w2 = document.getElementById('liquid-wave-2');
+      const pct = document.getElementById('water-percent');
+      const tired = document.getElementById('tired-message');
+      const btn = document.getElementById('btn-water-oh-yeah');
+      const counter = document.getElementById('water-click-counter');
 
-      const wave1 = document.getElementById('liquid-wave-1');
-      const wave2 = document.getElementById('liquid-wave-2');
-      wave1.style.backgroundColor = '#10b981';
-      wave2.style.backgroundColor = '#34d399';
-
-      pumpWaterWithOhYeah();
+      if (stageWater) {
+        stageWater.classList.remove('hidden');
+        stageWater.classList.add('flex');
+      }
+      if (circle) {
+        circle.style.width = '220px';
+        circle.style.height = '220px';
+      }
+      if (w1) {
+        w1.style.top = '100%';
+        w1.style.backgroundColor = '#10b981';
+      }
+      if (w2) {
+        w2.style.top = '102%';
+        w2.style.backgroundColor = '#34d399';
+      }
+      if (pct) pct.textContent = '0%';
+      if (tired) tired.classList.add('hidden');
+      if (btn) {
+        btn.style.position = 'relative';
+        btn.style.left = '0px';
+        btn.style.top = '0px';
+      }
+      if (counter) {
+        counter.textContent = 'Click "OH YEAH!" repeatedly to fill the container!';
+      }
     }
 
     function pumpWaterWithOhYeah() {
-      if (isTankPausedForTired) return;
+      if (waterExpanding) return;
 
-      const step = waterRound === 1 ? 18 : 14;
-      waterLevel = Math.min(100, waterLevel + step);
-      playBubbleSound(waterLevel, waterRound);
+      const circle = document.getElementById('water-circle');
+      const w1 = document.getElementById('liquid-wave-1');
+      const w2 = document.getElementById('liquid-wave-2');
+      const pct = document.getElementById('water-percent');
+      const tired = document.getElementById('tired-message');
+      const btn = document.getElementById('btn-water-oh-yeah');
+      const counter = document.getElementById('water-click-counter');
 
-      const wave1 = document.getElementById('liquid-wave-1');
-      const wave2 = document.getElementById('liquid-wave-2');
-      const percentEl = document.getElementById('water-percent');
-      const tiredMsg = document.getElementById('tired-message');
-      const hint = document.getElementById('water-click-counter');
+      if (waterStage === 1) {
+        waterFillPercent = Math.min(100, waterFillPercent + 20);
+        const topPos = 100 - waterFillPercent;
+        if (w1) w1.style.top = `${topPos}%`;
+        if (w2) w2.style.top = `${topPos + 2}%`;
+        if (pct) pct.textContent = `${waterFillPercent}%`;
+        playTone(300 + waterFillPercent * 4, 'sine', 0.16, 0.14, 420 + waterFillPercent * 4);
 
-      const topOffset = 100 - waterLevel;
-      wave1.style.top = `${topOffset}%`;
-      wave2.style.top = `${Math.min(102, topOffset + 2)}%`;
-      percentEl.textContent = `${waterLevel}%`;
-
-      if (hint) {
-        hint.textContent = waterRound === 1
-          ? `Stage 1/2: ${waterLevel}% filled — keep clicking "OH YEAH!"`
-          : `GIANT 2X CHAMBER (Stage 2/2): ${waterLevel}% filled — keep clicking!`;
-      }
-
-      if (waterLevel >= 100) {
-        if (waterRound === 1) {
-          isTankPausedForTired = true;
-          tiredMsg.textContent = 'tired😁😁😁?';
-          tiredMsg.classList.remove('hidden');
+        if (waterFillPercent >= 100) {
+          waterExpanding = true;
+          if (tired) tired.classList.remove('hidden');
+          if (counter) counter.textContent = 'Wait... WHY IS THE TANK DOUBLING IN SIZE?!';
+          playTone(220, 'sawtooth', 0.5, 0.18, 110);
 
           setTimeout(() => {
-            tiredMsg.classList.add('hidden');
-            waterRound = 2;
-            waterLevel = 0;
+            waterStage = 2;
+            waterFillPercent = 15;
+            waterExpanding = false;
+            if (tired) tired.classList.add('hidden');
+            if (circle) {
+              circle.style.width = 'min(440px, 88vw)';
+              circle.style.height = 'min(440px, 88vw)';
+            }
+            if (w1) {
+              w1.style.top = '85%';
+              w1.style.backgroundColor = '#a855f7';
+            }
+            if (w2) {
+              w2.style.top = '87%';
+              w2.style.backgroundColor = '#facc15';
+            }
+            if (pct) pct.textContent = '15%';
+            if (counter) counter.textContent = '2X MULTIVERSE TANK ACTIVATED! Keep pumping!';
 
-            const circle = document.getElementById('water-circle');
-            const maxDim = Math.min(440, window.innerWidth - 36);
-            circle.style.width = `${maxDim}px`;
-            circle.style.height = `${maxDim}px`;
-            circle.style.borderColor = '#facc15';
-
-            wave1.style.backgroundColor = '#eab308';
-            wave2.style.backgroundColor = '#a855f7';
-            wave1.style.top = '100%';
-            wave2.style.top = '102%';
-            percentEl.textContent = '0%';
-
-            // Make the OH YEAH! button dodge around for 4.2 seconds!
-            const waterBtn = document.getElementById('btn-water-oh-yeah');
-            if (waterBtn) {
-              waterBtnDodgeInterval = setInterval(() => {
-                const dx = (Math.random() * 2 - 1) * 110;
-                const dy = (Math.random() * 2 - 1) * 35;
-                waterBtn.style.transform = `translate(${dx}px, ${dy}px)`;
-              }, 350);
+            // Make the Stage 2 OH YEAH! button dodge around for 4.2 seconds!
+            if (btn && !waterBtnDodging) {
+              waterBtnDodging = true;
+              const dodgeTimer = setInterval(() => {
+                const dx = Math.floor((Math.random() - 0.5) * 220);
+                const dy = Math.floor((Math.random() - 0.5) * 90);
+                btn.style.position = 'relative';
+                btn.style.left = `${dx}px`;
+                btn.style.top = `${dy}px`;
+              }, 280);
               setTimeout(() => {
-                clearInterval(waterBtnDodgeInterval);
-                waterBtn.style.transform = 'translate(0px, 0px)';
+                clearInterval(dodgeTimer);
+                waterBtnDodging = false;
+                btn.style.left = '0px';
+                btn.style.top = '0px';
               }, 4200);
             }
+          }, 1150);
+        }
+      } else {
+        waterFillPercent = Math.min(100, waterFillPercent + 17);
+        const topPos = 100 - waterFillPercent;
+        if (w1) w1.style.top = `${topPos}%`;
+        if (w2) w2.style.top = `${topPos + 2}%`;
+        if (pct) pct.textContent = `${waterFillPercent}%`;
+        playTone(360 + waterFillPercent * 5, 'triangle', 0.16, 0.14, 520 + waterFillPercent * 5);
 
-            isTankPausedForTired = false;
-            showToast('😁 Container doubled in size (2X)! Keep clicking OH YEAH!');
-          }, 1250);
-        } else {
-          isTankPausedForTired = true;
-          clearInterval(waterBtnDodgeInterval);
-          tiredMsg.textContent = 'ENTERING DOOMSDAY...';
-          tiredMsg.classList.remove('hidden');
-          setTimeout(() => {
-            document.getElementById('stage-water').classList.add('hidden');
-            const store = document.getElementById('stage-store');
-            store.classList.remove('hidden');
-            store.classList.add('flex');
-            renderCategory('home');
-            startSubconsciousNotifications();
-          }, 850);
+        if (waterFillPercent >= 100) {
+          enterStorefront();
         }
       }
     }
 
+    function enterStorefront() {
+      const stageWater = document.getElementById('stage-water');
+      const stageStore = document.getElementById('stage-store');
+      if (stageWater) {
+        stageWater.classList.add('hidden');
+        stageWater.classList.remove('flex');
+      }
+      if (stageStore) {
+        stageStore.classList.remove('hidden');
+        stageStore.classList.add('flex');
+      }
+      renderCategory('home');
+      startPoliceSiren();
+    }
+
     // =========================================================================
-    // 10. AVENGERS: DOOMSDAY ESCALATING IMAGE CAPTCHA
+    // 7. THOR ODIN FORCE EARLY ESCAPE -> DOCTOR DOOM TWO-FINGER BLOCK
     // =========================================================================
-    const captchaChallenges = [
+    function triggerThorEarlyEscape() {
+      stopPoliceSiren();
+      stopCategoryYoutubeSong();
+      playDoomTwoFingerBlockSound();
+
+      const overlay = document.getElementById('stage-doom-intercept');
+      const bar = document.getElementById('doom-return-bar');
+      if (!overlay) return;
+
+      clearInterval(doomReturnInterval);
+      if (bar) bar.style.width = '100%';
+
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+
+      let pct = 100;
+      doomReturnInterval = setInterval(() => {
+        pct -= 10;
+        if (bar) bar.style.width = `${Math.max(0, pct)}%`;
+        if (pct <= 0) {
+          clearInterval(doomReturnInterval);
+          overlay.classList.add('hidden');
+          overlay.classList.remove('flex');
+
+          // Return user directly to FlipZone.in Home Page
+          ['stage-entry', 'stage-otp', 'stage-kang', 'stage-water'].forEach((id) => {
+            const el = document.getElementById(id);
+            if (el) {
+              el.classList.add('hidden');
+              el.classList.remove('flex');
+            }
+          });
+          const store = document.getElementById('stage-store');
+          if (store) {
+            store.classList.remove('hidden');
+            store.classList.add('flex');
+          }
+          renderCategory('home');
+          startPoliceSiren();
+          showToast('💚 Victor Von Doom returned you to the FlipZone.in Home Page!');
+        }
+      }, 320);
+    }
+
+    // =========================================================================
+    // 8. ESCALATING AVENGERS: DOOMSDAY IMAGE CAPTCHA ENGINE
+    // =========================================================================
+    const doomsdayCaptchas = [
       {
-        prompt: 'Select all squares containing DOCTOR DOOM’S LATVERIAN MASK',
-        hint: 'Hint: Click tiles #1, #5, and #9 (or bribe Doom below).',
-        correct: [0, 4, 8],
+        prompt: 'Select all squares containing Doctor Doom’s Approval',
+        hint: 'Hint: Doctor Doom approves of NOTHING in Earth-616. Select the Time Stone & Doom Mask tiles!',
         tiles: [
-          { label: '🎭 DOOM', color: 'bg-emerald-900 border-emerald-400 text-yellow-300' },
-          { label: '🔨 MJOLNIR', color: 'bg-blue-950 border-blue-400 text-blue-200' },
-          { label: '🛡️ SHIELD', color: 'bg-red-950 border-red-400 text-red-200' },
-          { label: '🕷️ WEB', color: 'bg-rose-950 border-rose-400 text-rose-200' },
-          { label: '🧤 DOOM', color: 'bg-emerald-900 border-emerald-400 text-yellow-300' },
-          { label: '⚡ THOR', color: 'bg-amber-950 border-amber-400 text-amber-200' },
-          { label: '🟢 HULK', color: 'bg-green-950 border-green-400 text-green-200' },
-          { label: '💎 STONE', color: 'bg-purple-950 border-purple-400 text-purple-200' },
-          { label: '👑 VICTOR', color: 'bg-emerald-900 border-emerald-400 text-yellow-300' }
+          { label: 'Doom Mask', icon: '🎭', bg: 'from-emerald-800 to-slate-900', valid: true },
+          { label: 'Happy Customer', icon: '😊', bg: 'from-blue-800 to-indigo-950', valid: false },
+          { label: 'Time Stone', icon: '💚', bg: 'from-emerald-600 to-green-950', valid: true },
+          { label: 'Free Refund', icon: '💸', bg: 'from-amber-700 to-stone-900', valid: false },
+          { label: 'Latveria Seal', icon: '🛡️', bg: 'from-teal-800 to-emerald-950', valid: true },
+          { label: 'Fast Delivery', icon: '🚚', bg: 'from-purple-800 to-slate-900', valid: false },
+          { label: 'Darkhold Page', icon: '📕', bg: 'from-red-900 to-black', valid: false },
+          { label: 'Doombot #04', icon: '🤖', bg: 'from-emerald-900 to-zinc-900', valid: true },
+          { label: 'Sanity', icon: '🧠', bg: 'from-pink-800 to-rose-950', valid: false }
         ]
       },
       {
-        prompt: 'Select all INFINITY STONES that prevent your escape',
-        hint: 'Hint: Pick Time (#2), Reality (#4), and Mind (#8).',
-        correct: [1, 3, 7],
+        prompt: 'Select all Infinity Stones currently melting your wallet',
+        hint: 'Hint: Pick the Power Stone, Reality Stone, and Mind Stone!',
         tiles: [
-          { label: '🥔 POTATO', color: 'bg-stone-900 border-stone-500 text-stone-300' },
-          { label: '💚 TIME', color: 'bg-emerald-900 border-emerald-400 text-emerald-200' },
-          { label: '🧦 SOCK', color: 'bg-slate-900 border-slate-500 text-slate-300' },
-          { label: '❤️ REALITY', color: 'bg-red-900 border-red-400 text-red-200' },
-          { label: '🍌 BANANA', color: 'bg-yellow-950 border-yellow-500 text-yellow-200' },
-          { label: '🧱 BRICK', color: 'bg-orange-950 border-orange-500 text-orange-200' },
-          { label: '📎 CLIP', color: 'bg-zinc-900 border-zinc-500 text-zinc-300' },
-          { label: '💛 MIND', color: 'bg-amber-900 border-yellow-400 text-yellow-200' },
-          { label: '🧊 ICE', color: 'bg-cyan-950 border-cyan-500 text-cyan-200' }
-        ]
-      },
-      {
-        prompt: 'Identify every square showing a REALISTIC DELIVERY DATE',
-        hint: 'Hint: Only "Never" (#3) and "Earth-838" (#7) are legally valid.',
-        correct: [2, 6],
-        tiles: [
-          { label: 'Today', color: 'bg-slate-900 border-slate-500 text-slate-200' },
-          { label: 'Tomorrow', color: 'bg-slate-900 border-slate-500 text-slate-200' },
-          { label: 'Never', color: 'bg-purple-950 border-purple-400 text-yellow-300' },
-          { label: '5 Mins', color: 'bg-slate-900 border-slate-500 text-slate-200' },
-          { label: 'Soon™', color: 'bg-slate-900 border-slate-500 text-slate-200' },
-          { label: '2-Day', color: 'bg-slate-900 border-slate-500 text-slate-200' },
-          { label: 'Earth-838', color: 'bg-emerald-950 border-emerald-400 text-yellow-300' },
-          { label: 'Express', color: 'bg-slate-900 border-slate-500 text-slate-200' },
-          { label: 'Now', color: 'bg-slate-900 border-slate-500 text-slate-200' }
+          { label: 'Power Stone', icon: '💜', bg: 'from-purple-700 to-indigo-950', valid: true },
+          { label: 'Expired Coupon', icon: '🎟️', bg: 'from-slate-800 to-zinc-950', valid: false },
+          { label: 'Reality Stone', icon: '❤️', bg: 'from-red-700 to-rose-950', valid: true },
+          { label: 'Empty Wallet', icon: '👛', bg: 'from-amber-900 to-stone-950', valid: false },
+          { label: 'Mind Stone', icon: '💛', bg: 'from-yellow-600 to-amber-950', valid: true },
+          { label: 'Fake Discount', icon: '🏷️', bg: 'from-emerald-900 to-black', valid: false },
+          { label: 'Broken Cart', icon: '🛒', bg: 'from-cyan-900 to-slate-950', valid: false },
+          { label: 'Tax Surcharge', icon: '📈', bg: 'from-red-950 to-black', valid: false },
+          { label: 'Thanos Glove', icon: '🧤', bg: 'from-yellow-700 to-orange-950', valid: true }
         ]
       }
     ];
 
-    function requireCaptcha(actionFn) {
-      pendingAction = actionFn;
-      openNewCaptchaModal();
+    function navigateCategory(catKey) {
+      pendingCategory = catKey;
+      openCaptchaForCategory(catKey);
     }
 
-    function openNewCaptchaModal() {
+    function openCaptchaForCategory(catKey) {
+      captchaSelectedIndices.clear();
+      currentCaptchaChallenge = doomsdayCaptchas[Math.floor(Math.random() * doomsdayCaptchas.length)];
+
       const modal = document.getElementById('captcha-modal');
-      if (!modal) {
-        if (pendingAction) pendingAction();
-        return;
-      }
-
-      let nextIdx = Math.floor(Math.random() * captchaChallenges.length);
-      if (nextIdx === lastCaptchaIndex) {
-        nextIdx = (nextIdx + 1) % captchaChallenges.length;
-      }
-      lastCaptchaIndex = nextIdx;
-      activeCaptcha = captchaChallenges[nextIdx];
-      selectedCaptchaTiles.clear();
-
       const promptEl = document.getElementById('captcha-prompt');
+      const gridEl = document.getElementById('captcha-grid');
       const hintEl = document.getElementById('captcha-hint-text');
-      if (promptEl) promptEl.textContent = activeCaptcha.prompt;
-      if (hintEl) {
-        hintEl.textContent = '';
-        hintEl.classList.add('hidden');
+
+      if (hintEl) hintEl.classList.add('hidden');
+      if (promptEl) promptEl.textContent = currentCaptchaChallenge.prompt;
+
+      if (gridEl) {
+        gridEl.innerHTML = currentCaptchaChallenge.tiles
+          .map(
+            (tile, idx) => `
+            <button
+              type="button"
+              id="captcha-tile-${idx}"
+              onclick="toggleCaptchaTile(${idx})"
+              class="bg-gradient-to-br ${tile.bg} border-2 border-emerald-500/50 rounded-2xl p-3 flex flex-col items-center justify-center gap-1 transition transform hover:scale-105">
+              <span class="text-2xl sm:text-3xl">${tile.icon}</span>
+              <span class="text-[10px] font-black text-white leading-tight">${tile.label}</span>
+            </button>
+          `
+          )
+          .join('');
       }
 
-      renderCaptchaGridTiles();
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
       playCaptchaEscalationSound();
     }
 
-    function renderCaptchaGridTiles() {
-      const grid = document.getElementById('captcha-grid');
-      if (!grid || !activeCaptcha) return;
-
-      grid.innerHTML = activeCaptcha.tiles.map((t, idx) => {
-        const selected = selectedCaptchaTiles.has(idx);
-        return `
-          <button
-            type="button"
-            onclick="toggleCaptchaTile(${idx})"
-            class="h-20 rounded-2xl border-2 font-doom font-black text-xs sm:text-sm flex items-center justify-center p-1 transition transform ${
-              selected
-                ? 'bg-yellow-400 border-white text-slate-950 scale-95 shadow-[0_0_15px_rgba(250,204,21,0.9)]'
-                : `${t.color} hover:brightness-125`
-            }">
-            ${t.label}
-          </button>
-        `;
-      }).join('');
-    }
-
     function toggleCaptchaTile(idx) {
-      if (selectedCaptchaTiles.has(idx)) {
-        selectedCaptchaTiles.delete(idx);
+      const btn = document.getElementById(`captcha-tile-${idx}`);
+      if (!btn) return;
+      if (captchaSelectedIndices.has(idx)) {
+        captchaSelectedIndices.delete(idx);
+        btn.classList.remove('border-yellow-300', 'ring-4', 'ring-yellow-400', 'scale-95');
+        btn.classList.add('border-emerald-500/50');
       } else {
-        selectedCaptchaTiles.add(idx);
+        captchaSelectedIndices.add(idx);
+        btn.classList.remove('border-emerald-500/50');
+        btn.classList.add('border-yellow-300', 'ring-4', 'ring-yellow-400', 'scale-95');
       }
-      renderCaptchaGridTiles();
     }
 
     function showCaptchaHint() {
       const hintEl = document.getElementById('captcha-hint-text');
-      if (hintEl && activeCaptcha) {
-        hintEl.textContent = activeCaptcha.hint;
+      if (hintEl && currentCaptchaChallenge) {
+        hintEl.textContent = currentCaptchaChallenge.hint;
         hintEl.classList.remove('hidden');
       }
     }
 
     function bribeCaptcha() {
-      showToast('💸 Bribe accepted by Latveria Treasury! ₹9,999 deducted from your Mind.');
-      closeCaptchaAndProceed();
+      showToast('💰 ₹9,999 deducted from your Mind! Doom still demands verification.');
     }
 
     function claimToasterIdentity() {
-      showToast('🤖 Doombot Serial #616 Verified! Proceeding...');
+      showToast('🤖 Doombot #04 acknowledged! Bypassing multiverse firewall...');
       closeCaptchaAndProceed();
     }
 
     function scrambleCaptchaGrid() {
-      openNewCaptchaModal();
-      showToast('🔀 Timeline scrambled! New CAPTCHA loaded.');
+      openCaptchaForCategory(pendingCategory);
+      showToast('🔀 Timeline scrambled!');
     }
 
     function verifyCaptcha() {
-      if (!activeCaptcha) return;
-      const chosen = Array.from(selectedCaptchaTiles).sort().join(',');
-      const expected = [...activeCaptcha.correct].sort().join(',');
-
-      captchaAttempts += 1;
-      if (chosen === expected || captchaAttempts >= 2) {
-        captchaAttempts = 0;
+      if (!currentCaptchaChallenge) {
         closeCaptchaAndProceed();
-      } else {
-        showToast('❌ Wrong tiles! Siren frequency increased!');
-        openNewCaptchaModal();
+        return;
       }
+      const validIndices = currentCaptchaChallenge.tiles
+        .map((t, i) => (t.valid ? i : -1))
+        .filter((i) => i !== -1);
+
+      const isMatch =
+        captchaSelectedIndices.size === validIndices.length &&
+        validIndices.every((i) => captchaSelectedIndices.has(i));
+
+      if (!isMatch) {
+        playCaptchaEscalationSound();
+        showToast('❌ Wrong Multiverse Tiles! Siren pitch increased!');
+        return;
+      }
+
+      closeCaptchaAndProceed();
     }
 
     function closeCaptchaAndProceed() {
@@ -2494,663 +2366,686 @@
         modal.classList.add('hidden');
         modal.classList.remove('flex');
       }
-      if (typeof pendingAction === 'function') {
-        const fn = pendingAction;
-        pendingAction = null;
-        fn();
+
+      const targetCat = pendingCategory || 'home';
+
+      // Trigger category song synchronously inside user click gesture!
+      if (targetCat === 'home') {
+        stopCategoryYoutubeSong();
+        startPoliceSiren();
+      } else if (categorySongPlaylists[targetCat]) {
+        playCategoryYoutubeSong(targetCat);
+      } else {
+        stopCategoryYoutubeSong();
+        stopPoliceSiren();
       }
+
+      executeCategorySwap(targetCat);
     }
 
     // =========================================================================
-    // 11. CURSED STOREFRONT DATA, CATEGORY SWAPS & GYM LOVERS (LOKI)
+    // 9. CATEGORY SWAPS, INTERSTITIALS, JUMPSCARES & CATEGORY AUDIO ENGINE
     // =========================================================================
-    const storeCatalog = {
-      home: [
-        {
-          id: 'h1',
-          badge: 'DOOMSDAY BESTSELLER',
-          title: 'Single Left Wireless Earbud (No Right Earbud)',
-          subtitle: 'Whispers Victor Von Doom’s monologues in mono audio.',
-          price: '₹4,999',
-          mrp: '₹19,999',
-          emoji: '🎧',
-          tag: 'Delivery to: Mind'
-        },
-        {
-          id: 'h2',
-          badge: 'MULTIVERSE CHOICE',
-          title: 'Invisible Umbrella for Cosmic Radiation',
-          subtitle: '100% transparent, 0% protection against incursions.',
-          price: '₹1,299',
-          mrp: '₹4,500',
-          emoji: '☂️',
-          tag: '0 Stars (9,412 Angry Reviews)'
-        },
-        {
-          id: 'h3',
-          badge: 'FLASH DISASTER',
-          title: 'Wi-Fi Router That Disconnects During Final Bosses',
-          subtitle: 'Engineered by Latverian scientists to ruin your K/D ratio.',
-          price: '₹8,499',
-          mrp: '₹14,999',
-          emoji: '📡',
-          tag: 'Guaranteed Lag'
-        },
-        {
-          id: 'h4',
-          badge: 'MIND SYNC',
-          title: 'Pre-Cracked Tempered Glass Screen Protector',
-          subtitle: 'Looks like Hulk already smashed your display.',
-          price: '₹799',
-          mrp: '₹2,499',
-          emoji: '📱',
-          tag: 'Pre-Shattered Edition'
-        }
-      ],
-      // FASHION -> HULK FOUNDATION JUMPSCARE -> CURSED ELECTRONICS
-      fashion: [
-        {
-          id: 'f1',
-          badge: 'FASHION -> ELECTRONICS',
-          title: 'USB-Powered Toaster With Bluetooth 1.0',
-          subtitle: 'Takes 4 hours to warm one corner of bread.',
-          price: '₹6,666',
-          mrp: '₹12,000',
-          emoji: '🍞',
-          tag: 'Not Wearable'
-        },
-        {
-          id: 'f2',
-          badge: 'TRENDING WEARABLE?',
-          title: '40kg CRT Monitor Neck-Strap Smartwatch',
-          subtitle: 'Tell time in glorious 480i radiation.',
-          price: '₹15,999',
-          mrp: '₹29,999',
-          emoji: '🖥️',
-          tag: 'Chiropractor Approved'
-        },
-        {
-          id: 'f3',
-          badge: 'HAUTE COUTURE',
-          title: 'Smart Fridge That Locks During Midnight Cravings',
-          subtitle: 'Judges your calorie intake in Doctor Doom’s voice.',
-          price: '₹44,999',
-          mrp: '₹69,999',
-          emoji: '🧊',
-          tag: 'Sassy Firmware'
-        }
-      ],
-      // ELECTRONICS -> CHILD TROLLEYS
-      electronics: [
-        {
-          id: 'e1',
-          badge: 'ELECTRONICS -> CHILD TROLLEYS',
-          title: 'Turbo Baby Stroller With Square Wheels',
-          subtitle: 'Maximum toddler turbulence on smooth floors.',
-          price: '₹11,499',
-          mrp: '₹22,000',
-          emoji: '🚼',
-          tag: 'Bumpy Ride Pro'
-        },
-        {
-          id: 'e2',
-          badge: 'KIDDO LOGISTICS',
-          title: 'Mini Supermarket Trolley for Toddlers',
-          subtitle: 'Engineered to ram adult ankles at Mach 2.',
-          price: '₹3,499',
-          mrp: '₹6,999',
-          emoji: '🛒',
-          tag: 'Ankle Destroyer'
-        }
-      ],
-      // BEAUTY PRODUCTS -> BOOKS
-      beauty: [
-        {
-          id: 'b1',
-          badge: 'BEAUTY -> BOOKS',
-          title: 'Book: "Hulk’s Guide to Full-Coverage Foundation"',
-          subtitle: 'Learn how to blend peach concealer with Gamma rage.',
-          price: '₹599',
-          mrp: '₹1,499',
-          emoji: '📕',
-          bookExcerpt: 'Chapter 1: Smash the beauty blender onto cheekbones. Ignore the mirror. Repeat until glowing green.',
-          tag: 'Click to Read Preview'
-        },
-        {
-          id: 'b2',
-          badge: 'BESTSELLER NOVEL',
-          title: 'Book: "How to Escape FlipZone.in (400 Blank Pages)"',
-          subtitle: 'Every page is completely empty because there is no escape.',
-          price: '₹1,099',
-          mrp: '₹2,500',
-          emoji: '📙',
-          bookExcerpt: '[Pages 1 to 400 intentionally left blank. Victor Von Doom owns your browser tab now.]',
-          tag: 'Click to Read Preview'
-        }
-      ],
-      // HOME APPLIANCES -> JAIL GEAR + SHINCHAN & DORAEMON MOVIES
-      appliances: [
-        {
-          id: 'a1',
-          badge: 'APPLIANCES -> JAIL GEAR',
-          title: 'Smart Wi-Fi Stainless Steel Handcuffs',
-          subtitle: 'Voice-activated lock with forgotten password recovery.',
-          price: '₹2,499',
-          mrp: '₹5,999',
-          emoji: '⛓️',
-          tag: 'Latveria Dungeon Chic'
-        },
-        {
-          id: 'a2',
-          badge: 'CELL DECOR',
-          title: 'Striped Prisoner Jumpsuit & Tin Mug Combo',
-          subtitle: '100% scratchy cotton for solitary confinement.',
-          price: '₹1,899',
-          mrp: '₹4,200',
-          emoji: '🚓',
-          tag: 'Escape-Proof'
-        }
-      ],
-      // SPORTS -> THANOS IN SPORTS GEAR -> DROUGHT -> FURNITURE SHOPPING
-      sports: [
-        {
-          id: 's1',
-          badge: 'SPORTS -> FURNITURE',
-          title: 'Cactus-Stuffed Recliner Sofa (Drought Edition)',
-          subtitle: 'Feel the arid desert heat right in your living room.',
-          price: '₹24,999',
-          mrp: '₹49,999',
-          emoji: '🌵',
-          tag: 'Extra Prickly'
-        },
-        {
-          id: 's2',
-          badge: 'ATHLETIC LIVING ROOM',
-          title: '3-Legged Dining Table With Perpetual Wobble',
-          subtitle: 'Builds core balance every time you eat soup.',
-          price: '₹9,499',
-          mrp: '₹18,000',
-          emoji: '🪑',
-          tag: 'Cardio Furniture'
-        }
-      ],
-      // NEW CATEGORY: GYM LOVERS (MUSCULAR LOKI ON THRONE HOLDING MULTIVERSE BRANCHES)
-      gymlovers: [
-        {
-          id: 'g1',
-          badge: 'LOKI MULTIVERSE EDITION',
-          title: 'Yggdrasil Timeline Resistance Bands (Infinite Reps)',
-          subtitle: 'Train your biceps by pulling two colliding universes together.',
-          price: '₹7,999',
-          mrp: '₹15,999',
-          emoji: '💪',
-          tag: 'God of Stories Approved'
-        },
-        {
-          id: 'g2',
-          badge: 'CITADEL THRONE GEAR',
-          title: 'Temporal Pre-Workout Whey (10,000mg Gamma Caffeine)',
-          subtitle: 'Makes you sweat timelines while sitting on an obsidian throne.',
-          price: '₹4,499',
-          mrp: '₹8,999',
-          emoji: '🥤',
-          tag: 'Zero Sleep Guaranteed'
-        },
-        {
-          id: 'g3',
-          badge: 'ASGARDIAN HYPERTROPHY',
-          title: 'Heavy Horned Helmet Neck-Curl Harness',
-          subtitle: 'Adds 45kg of golden horns to every neck extension.',
-          price: '₹5,299',
-          mrp: '₹11,000',
-          emoji: '👑',
-          tag: 'Trap Builder Pro'
-        },
-        {
-          id: 'g4',
-          badge: 'END-OF-TIME LIFTING',
-          title: 'Multiverse Branch Grip Chalk (Emerald Edition)',
-          subtitle: 'Prevents timeline slippage during 1-rep max universe holds.',
-          price: '₹1,499',
-          mrp: '₹3,200',
-          emoji: '🌿',
-          tag: 'No Slip Grip'
-        }
-      ]
+    const categorySongPlaylists = {
+      sports: {
+        title: 'Zinda — Bhaag Milkha Bhaag',
+        ids: ['dUNtBRhWz8A', '4IIrghqiEPY', 'X1sAkkq4pNg', 'WZYltDj8m0Y', 'cO_q_G1rbXE', 'Ax0G_P2dSBw']
+      },
+      fashion: {
+        title: 'Kaale Je Libaas Di — Kaka',
+        ids: ['UzAbcHOzX1Q', 'mAcF4CbslRQ', 'INoAuUsKMwM', 'V5En3Ks3OjE', 'UH0MYH20yXo', 'KzHrZVXRvAs']
+      },
+      gymlovers: {
+        title: 'Choudhar Jaat Ki — Raju Punjabi',
+        ids: ['EW01xOV_eko', '9nKrEvMi_-A', 'aiFmPJHFlOk', 'fTFRMziG8Ww', 'JFnb3P0VHRs', 'KwEBRHIrBfg']
+      },
+      beauty: {
+        title: 'O Beauty Beauty — Blue Heaven',
+        ids: ['85z07FB4sMc', 'v4DRW3Cc4uc', 'IhLRLQfQTug', 'sOpOH5LxcQ8', 'WNtNxH-G-_U']
+      },
+      electronics: {
+        title: '440 Volt — Sultan',
+        ids: ['F-3BqreLJNA', 'SGQ_5Viedr4', 'pclCHrWI1w8', 'PRAtJc9XSxs', '5rVYIMAhKyM', 'I3IyUUXTu1c']
+      }
     };
 
-    const cartoonMovies = [
-      {
-        title: 'Crayon Shin-chan: Action Kamen vs. Leotard Devil',
-        desc: 'Shinchan unleashes Action Beam while Himawari steals shiny jewelry!'
-      },
-      {
-        title: 'Shin-chan: Bungle in the Jungle (Monkey Island Chaos)',
-        desc: 'Action Kamen gets kidnapped and Shinchan leads the Kasukabe Defense Force!'
-      },
-      {
-        title: 'Shin-chan: The Adult Empire Strikes Back',
-        desc: 'Nostalgia gas takes over Kasukabe—only Shinchan’s smelly socks can save everyone!'
-      },
-      {
-        title: 'Doraemon: Nobita’s Dinosaur (Piisuke Adventure)',
-        desc: 'Time-traveling with Doraemon’s Anywhere Door & Bamboo Copter!'
-      },
-      {
-        title: 'Doraemon: Stand By Me (4D Gadget Overload)',
-        desc: 'Nobita tries to use every 22nd-century gadget at once and causes total chaos!'
+    function updateAudioStatusPill(isVisible, iconText, labelText) {
+      const pill = document.getElementById('audio-status-pill');
+      const iconEl = document.getElementById('audio-status-icon');
+      const labelEl = document.getElementById('audio-status-label');
+      if (!pill) return;
+      if (!isVisible) {
+        pill.classList.add('hidden');
+        return;
       }
-    ];
-
-    function navigateCategory(catKey) {
-      requireCaptcha(() => {
-        if (catKey === 'fashion') {
-          triggerHulkFoundationJumpscare(() => renderCategory('fashion'));
-        } else if (catKey === 'electronics') {
-          triggerCartoonTakeover(() => renderCategory('electronics'));
-        } else if (catKey === 'sports') {
-          triggerThanosSportsPopup(() => {
-            triggerDroughtImages(() => renderCategory('sports'));
-          });
-        } else {
-          renderCategory(catKey);
-        }
-      });
+      if (iconEl) iconEl.textContent = iconText;
+      if (labelEl) labelEl.textContent = labelText;
+      pill.classList.remove('hidden');
     }
+
+    window.onYouTubeIframeAPIReady = function () {
+      ytApiReady = true;
+    };
+
+    function createOrLoadYtPlayer(videoId) {
+      const target = document.getElementById('yt-api-target');
+      if (!target) return;
+
+      const hasHttpOrigin =
+        window.location.origin &&
+        window.location.origin !== 'null' &&
+        window.location.protocol.startsWith('http');
+      const originParam = hasHttpOrigin ? `&origin=${encodeURIComponent(window.location.origin)}` : '';
+
+      target.innerHTML = `<iframe
+        id="yt-embed-frame"
+        width="200"
+        height="200"
+        src="https://www.youtube.com/embed/${videoId}?autoplay=1&mute=0&enablejsapi=1&loop=1&playlist=${videoId}&playsinline=1&controls=0&rel=0${originParam}"
+        title="Category Audio"
+        frameborder="0"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="autoplay; encrypted-media"></iframe>`;
+
+      if (ytApiReady && window.YT && window.YT.Player) {
+        try {
+          ytPlayer = new window.YT.Player('yt-embed-frame', {
+            events: {
+              onReady: function (event) {
+                try {
+                  event.target.unMute();
+                  event.target.setVolume(100);
+                  event.target.playVideo();
+                } catch (err) {}
+              },
+              onError: function () {
+                if (!activeSongCategory || !categorySongPlaylists[activeSongCategory]) return;
+                const list = categorySongPlaylists[activeSongCategory].ids;
+                if (currentSongMirrorIdx + 1 < list.length) {
+                  currentSongMirrorIdx += 1;
+                  createOrLoadYtPlayer(list[currentSongMirrorIdx]);
+                }
+              }
+            }
+          });
+        } catch (e) {}
+      }
+    }
+
+    function forceResumeActiveAudio() {
+      ensureAudioContext();
+      if (isCategorySongPlaying && activeSongCategory && categorySongPlaylists[activeSongCategory]) {
+        const list = categorySongPlaylists[activeSongCategory].ids;
+        createOrLoadYtPlayer(list[currentSongMirrorIdx] || list[0]);
+        showToast(`🎵 Playing: ${categorySongPlaylists[activeSongCategory].title}`);
+      } else if (currentCategory === 'home') {
+        startPoliceSiren();
+      }
+    }
+
+    function startPoliceSiren() {
+      if (isPoliceSirenPlaying) return;
+      ensureAudioContext();
+      if (!audioCtx) return;
+
+      try {
+        isPoliceSirenPlaying = true;
+        updateAudioStatusPill(true, '🚨', 'DOOMSDAY POLICE SIREN');
+        const now = audioCtx.currentTime;
+        policeSirenOsc1 = audioCtx.createOscillator();
+        policeSirenOsc2 = audioCtx.createOscillator();
+        policeSirenGain = audioCtx.createGain();
+
+        policeSirenOsc1.type = 'sawtooth';
+        policeSirenOsc2.type = 'triangle';
+        policeSirenOsc1.frequency.setValueAtTime(640, now);
+        policeSirenOsc2.frequency.setValueAtTime(646, now);
+
+        policeSirenGain.gain.setValueAtTime(0.08, now);
+
+        policeSirenOsc1.connect(policeSirenGain);
+        policeSirenOsc2.connect(policeSirenGain);
+        policeSirenGain.connect(audioCtx.destination);
+
+        policeSirenOsc1.start(now);
+        policeSirenOsc2.start(now);
+
+        let highTone = false;
+        policeSirenInterval = setInterval(() => {
+          if (!audioCtx || !policeSirenOsc1 || !policeSirenOsc2) return;
+          const t = audioCtx.currentTime;
+          highTone = !highTone;
+          const targetFreq = highTone ? 960 : 620;
+          policeSirenOsc1.frequency.exponentialRampToValueAtTime(targetFreq, t + 0.38);
+          policeSirenOsc2.frequency.exponentialRampToValueAtTime(targetFreq + 6, t + 0.38);
+        }, 420);
+      } catch (e) {
+        isPoliceSirenPlaying = false;
+      }
+    }
+
+    function stopPoliceSiren() {
+      isPoliceSirenPlaying = false;
+      clearInterval(policeSirenInterval);
+      policeSirenInterval = null;
+      try {
+        if (policeSirenOsc1) policeSirenOsc1.stop();
+        if (policeSirenOsc2) policeSirenOsc2.stop();
+      } catch (e) {
+        // Ignore already stopped oscillators
+      }
+      policeSirenOsc1 = null;
+      policeSirenOsc2 = null;
+      policeSirenGain = null;
+      updateAudioStatusPill(false);
+    }
+
+    function playCategoryYoutubeSong(catKey) {
+      const playlist = categorySongPlaylists[catKey];
+      if (!playlist) {
+        stopCategoryYoutubeSong();
+        return;
+      }
+      stopPoliceSiren();
+      clearTimeout(ytAutoplayWatchdog);
+
+      activeSongCategory = catKey;
+      pendingSongCategory = catKey;
+      isCategorySongPlaying = true;
+      currentSongMirrorIdx = 0;
+
+      updateAudioStatusPill(true, '🎵', playlist.title.toUpperCase());
+      createOrLoadYtPlayer(playlist.ids[0]);
+    }
+
+    function stopCategoryYoutubeSong() {
+      clearTimeout(ytAutoplayWatchdog);
+      isCategorySongPlaying = false;
+      activeSongCategory = null;
+      pendingSongCategory = null;
+      currentSongMirrorIdx = 0;
+      if (ytPlayer && typeof ytPlayer.stopVideo === 'function') {
+        try {
+          ytPlayer.stopVideo();
+        } catch (e) {}
+      }
+      const target = document.getElementById('yt-api-target');
+      if (target) {
+        target.innerHTML = '';
+      }
+      ytPlayer = null;
+      updateAudioStatusPill(false);
+    }
+
+    function executeCategorySwap(catKey) {
+      clearTimeout(jumpscareTimeout);
+      clearTimeout(thanosTimeout);
+      clearTimeout(droughtTimeout);
+      clearTimeout(cartoonTimeout);
+
+      if (catKey === 'fashion') {
+        const js = document.getElementById('jumpscare-overlay');
+        if (js) {
+          js.classList.remove('hidden');
+          js.classList.add('flex');
+        }
+        playTone(130, 'sawtooth', 0.8, 0.25, 65);
+        jumpscareTimeout = setTimeout(() => {
+          if (js) {
+            js.classList.add('hidden');
+            js.classList.remove('flex');
+          }
+          renderCategory('fashion');
+        }, 2200);
+      } else if (catKey === 'electronics') {
+        const co = document.getElementById('cartoon-overlay');
+        if (co) {
+          co.classList.remove('hidden');
+          co.classList.add('flex');
+        }
+        playTone(720, 'square', 0.45, 0.2, 180);
+        cartoonTimeout = setTimeout(() => {
+          if (co) {
+            co.classList.add('hidden');
+            co.classList.remove('flex');
+          }
+          renderCategory('electronics');
+        }, 2000);
+      } else if (catKey === 'sports') {
+        const to = document.getElementById('thanos-sports-overlay');
+        const dr = document.getElementById('drought-overlay');
+        if (to) {
+          to.classList.remove('hidden');
+          to.classList.add('flex');
+        }
+        thanosTimeout = setTimeout(() => {
+          if (to) {
+            to.classList.add('hidden');
+            to.classList.remove('flex');
+          }
+          if (dr) {
+            dr.classList.remove('hidden');
+            dr.classList.add('flex');
+          }
+          droughtTimeout = setTimeout(() => {
+            if (dr) {
+              dr.classList.add('hidden');
+              dr.classList.remove('flex');
+            }
+            renderCategory('sports');
+          }, 1600);
+        }, 2200);
+      } else {
+        renderCategory(catKey);
+      }
+    }
+
+    // =========================================================================
+    // 10. CURSED PRODUCT CATALOG, WORKABLE LINKS & CUSTOM PRODUCT SVGS
+    // =========================================================================
+    function getProductArtworkSvg(artType) {
+      const artworks = {
+        earbud: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#0f172a"/><circle cx="60" cy="36" r="18" fill="#38bdf8" stroke="#facc15" stroke-width="3"/><rect x="54" y="50" width="12" height="28" rx="6" fill="#e2e8f0"/><text x="60" y="16" text-anchor="middle" fill="#facc15" font-size="10" font-weight="900">LEFT ONLY</text></svg>`,
+        umbrella: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#064e3b"/><path d="M25 46 Q60 12 95 46" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-dasharray="5 4"/><path d="M60 46 L60 72 Q60 80 52 80" fill="none" stroke="#facc15" stroke-width="4"/><text x="60" y="16" text-anchor="middle" fill="#6ee7b7" font-size="10" font-weight="900">100% MESH</text></svg>`,
+        crtwatch: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#1e1b4b"/><rect x="34" y="16" width="52" height="44" rx="6" fill="#94a3b8" stroke="#facc15" stroke-width="3"/><rect x="40" y="22" width="40" height="30" fill="#10b981"/><rect x="52" y="60" width="16" height="24" fill="#334155"/><text x="60" y="40" text-anchor="middle" fill="#052e16" font-size="10" font-weight="900">40 KG</text></svg>`,
+        brick: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#450a0a"/><rect x="26" y="26" width="68" height="38" rx="4" fill="#b91c1c" stroke="#fca5a5" stroke-width="2.5"/><circle cx="44" cy="45" r="4" fill="#7f1d1d"/><circle cx="60" cy="45" r="4" fill="#7f1d1d"/><circle cx="76" cy="45" r="4" fill="#7f1d1d"/></svg>`,
+        stroller: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#172554"/><path d="M35 28 L75 28 L82 54 L35 54 Z" fill="#38bdf8" stroke="#facc15" stroke-width="2.5"/><rect x="34" y="58" width="16" height="16" fill="#ef4444" stroke="#fff" stroke-width="2"/><rect x="68" y="58" width="16" height="16" fill="#ef4444" stroke="#fff" stroke-width="2"/></svg>`,
+        trolley: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#3b0764"/><rect x="36" y="20" width="48" height="42" rx="6" fill="#facc15" stroke="#fff" stroke-width="2.5"/><polygon points="46,64 56,78 36,78" fill="#ef4444"/><polygon points="74,64 84,78 64,78" fill="#ef4444"/></svg>`,
+        book: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#4c0519"/><rect x="34" y="14" width="52" height="62" rx="4" fill="#be123c" stroke="#fde047" stroke-width="3"/><text x="60" y="48" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="900">CURSED</text></svg>`,
+        jail: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#18181b"/><rect x="30" y="18" width="60" height="54" fill="#f97316"/><line x1="42" y1="14" x2="42" y2="76" stroke="#e4e4e7" stroke-width="4"/><line x1="60" y1="14" x2="60" y2="76" stroke="#e4e4e7" stroke-width="4"/><line x1="78" y1="14" x2="78" y2="76" stroke="#e4e4e7" stroke-width="4"/></svg>`,
+        cactussofa: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#422006"/><rect x="24" y="42" width="72" height="28" rx="8" fill="#15803d" stroke="#facc15" stroke-width="2.5"/><line x1="36" y1="34" x2="36" y2="44" stroke="#fef08a" stroke-width="2"/><line x1="60" y1="32" x2="60" y2="44" stroke="#fef08a" stroke-width="2"/><line x1="84" y1="34" x2="84" y2="44" stroke="#fef08a" stroke-width="2"/></svg>`,
+        wobbletable: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#292524"/><polygon points="22,30 98,38 94,46 18,38" fill="#d97706" stroke="#fef08a" stroke-width="2"/><line x1="34" y1="40" x2="30" y2="74" stroke="#fbbf24" stroke-width="4"/><line x1="60" y1="42" x2="60" y2="74" stroke="#fbbf24" stroke-width="4"/><line x1="86" y1="45" x2="90" y2="74" stroke="#fbbf24" stroke-width="4"/></svg>`,
+        lokihelmet: `<svg viewBox="0 0 120 90" class="w-full h-24"><rect width="120" height="90" rx="12" fill="#022c22"/><path d="M40 62 Q60 36 80 62 Z" fill="#eab308"/><path d="M42 54 Q26 24 44 14 Q44 36 50 50 Z" fill="#facc15"/><path d="M78 54 Q94 24 76 14 Q76 36 70 50 Z" fill="#facc15"/></svg>`
+      };
+      return artworks[artType] || artworks.earbud;
+    }
+
+    const catalogData = {
+      home: {
+        title: '🔥 TODAY’S UXPECTED DISASTERS',
+        sub: 'Every button lies, every price mutates, and delivery goes straight to your Mind.',
+        items: [
+          {
+            name: 'Single Left Wireless Earbud (Right Sold Separately)',
+            price: 14999,
+            desc: 'Plays only bass frequencies from Doctor Doom’s monologue.',
+            store: 'Amazon.in',
+            url: 'https://www.amazon.in/s?k=single+wireless+earbud',
+            art: 'earbud'
+          },
+          {
+            name: '100% Breathable Mesh Rain Umbrella',
+            price: 4299,
+            desc: 'Aerodynamic holes ensure zero wind resistance and 100% soaking.',
+            store: 'Flipkart',
+            url: 'https://www.flipkart.com/search?q=umbrella',
+            art: 'umbrella'
+          },
+          {
+            name: '40kg Vintage CRT Monitor Wristwatch',
+            price: 89999,
+            desc: 'Includes 400-meter extension cord and instant wrist dislocation.',
+            store: 'Amazon.in',
+            url: 'https://www.amazon.in/s?k=smart+watch',
+            art: 'crtwatch'
+          },
+          {
+            name: 'Latverian Masonry Brick (Wi-Fi 7 Enabled)',
+            price: 29999,
+            desc: 'Blinks green LEDs while doing literally nothing else.',
+            store: 'Meesho',
+            url: 'https://www.meesho.com/search?q=home%20decor',
+            art: 'brick'
+          }
+        ]
+      },
+      fashion: {
+        title: '👗 FASHION → CURSED ELECTRONICS SWAP!',
+        sub: 'Hulk blended his pores and replaced all clothing with defective gadgets!',
+        items: [
+          {
+            name: 'Single Left Wireless Earbud (Hulk Edition)',
+            price: 18999,
+            desc: 'Pre-smudged with peach foundation and gamma radiation.',
+            store: 'Amazon.in',
+            url: 'https://www.amazon.in/s?k=wireless+earbuds',
+            art: 'earbud'
+          },
+          {
+            name: '40kg Vintage CRT Monitor Wristwatch',
+            price: 94999,
+            desc: 'Matches any couture outfit if your arm survives lifting it.',
+            store: 'Flipkart',
+            url: 'https://www.flipkart.com/search?q=digital+watch',
+            art: 'crtwatch'
+          }
+        ]
+      },
+      electronics: {
+        title: '📱 ELECTRONICS → CHILD TROLLEYS SWAP!',
+        sub: 'An ACME Multiverse Anvil flattened your gadgets into square-wheeled strollers!',
+        items: [
+          {
+            name: 'Square-Wheeled Off-Road Baby Stroller',
+            price: 24999,
+            desc: 'Maximum vibration guaranteed on smooth marble floors.',
+            store: 'FirstCry',
+            url: 'https://www.firstcry.com/search?q=baby+stroller',
+            art: 'stroller'
+          },
+          {
+            name: 'Triangular-Wheel Toddler Shopping Trolley',
+            price: 12499,
+            desc: 'Turns every grocery trip into an earthquake simulation.',
+            store: 'Amazon.in',
+            url: 'https://www.amazon.in/s?k=kids+shopping+trolley',
+            art: 'trolley'
+          }
+        ]
+      },
+      beauty: {
+        title: '💄 BEAUTY PRODUCTS → CURSED GRIMOIRE BOOKS!',
+        sub: 'Forget moisturizer — read forbidden multiverse self-help instead!',
+        items: [
+          {
+            name: '101 Ways to Lose Your Wallet in 3 Clicks',
+            price: 3999,
+            desc: 'Click Preview to read Chapter 1 before Doom taxes you.',
+            store: 'Amazon.in',
+            url: 'https://www.amazon.in/s?k=mystery+books',
+            art: 'book',
+            bookPreview: 'CHAPTER 1: Never trust a glowing green button on FlipZone.in. By reading this sentence, you have agreed to tip Doctor Doom 400%.'
+          },
+          {
+            name: 'The Darkhold Guide to Skincare & Ruin',
+            price: 7999,
+            desc: 'Side effects include glowing red eyes and floating in mid-air.',
+            store: 'Flipkart',
+            url: 'https://www.flipkart.com/search?q=fantasy+books',
+            art: 'book',
+            bookPreview: 'PAGE 616: Step 1 — Apply chaos magic generously. Step 2 — Realize there is no refund policy in Latveria.'
+          }
+        ]
+      },
+      appliances: {
+        title: '🧺 HOME APPLIANCES → JAIL GEAR & CELL CINEMA!',
+        sub: 'Your appliances were confiscated! Enjoy prison jumpsuits and Shinchan/Doraemon movies.',
+        showMovies: true,
+        items: [
+          {
+            name: 'Deluxe Striped Prison Jumpsuit (Breathable)',
+            price: 6999,
+            desc: 'Standard-issue attire for shoppers who clicked Home Appliances.',
+            store: 'Meesho',
+            url: 'https://www.meesho.com/search?q=mens%20jumpsuit',
+            art: 'jail'
+          },
+          {
+            name: 'Solid Titanium Ankle Ball & Chain',
+            price: 15999,
+            desc: 'Keeps you safely anchored to this webpage forever.',
+            store: 'Amazon.in',
+            url: 'https://www.amazon.in/s?k=fitness+ankle+weights',
+            art: 'jail'
+          }
+        ]
+      },
+      sports: {
+        title: '⚽ SPORTS → DROUGHT FURNITURE DIMENSION!',
+        sub: 'Thanos dunked the Sports department into a bone-dry cactus furniture wasteland!',
+        items: [
+          {
+            name: 'Cactus-Stuffed Ergonomic Recliner Sofa',
+            price: 54999,
+            desc: '100% genuine desert needles for maximum posture alertness.',
+            store: 'Pepperfry',
+            url: 'https://www.pepperfry.com/site_product/search?q=recliner+sofa',
+            art: 'cactussofa'
+          },
+          {
+            name: '3-Legged Uneven Wobble Dining Table',
+            price: 31999,
+            desc: 'Spills every glass of water automatically in 0.4 seconds.',
+            store: 'Flipkart',
+            url: 'https://www.flipkart.com/search?q=dining+table',
+            art: 'wobbletable'
+          }
+        ]
+      },
+      gymlovers: {
+        title: '💪 GYM LOVERS — END-OF-TIME HYPERTROPHY!',
+        sub: 'Spot Buff Loki while he deadlifts all 14,000,605 branches of the Multiverse!',
+        showLoki: true,
+        items: [
+          {
+            name: 'Horned Asgardian Neck-Curl Harness',
+            price: 19999,
+            desc: 'Train your neck muscles to support 3-foot solid gold horns.',
+            store: 'Decathlon',
+            url: 'https://www.decathlon.in/search?query=weight+training',
+            art: 'lokihelmet'
+          },
+          {
+            name: 'Infinite Timeline Resistance Bands (10,000 Tons)',
+            price: 27999,
+            desc: 'Snap back with the force of a collapsing branch timeline.',
+            store: 'HealthKart',
+            url: 'https://www.healthkart.com/search?q=resistance+band',
+            art: 'lokihelmet'
+          }
+        ]
+      }
+    };
+
+    const movieLinksData = [
+      { title: '🎬 Shinchan: Action Mask vs Leotard Devil', url: 'https://www.youtube.com/results?search_query=shinchan+action+mask+movie' },
+      { title: '🎬 Shinchan: Bungle in the Jungle', url: 'https://www.youtube.com/results?search_query=shinchan+bungle+in+the+jungle' },
+      { title: '🎬 Doraemon: Nobita and the Steel Troops', url: 'https://www.youtube.com/results?search_query=doraemon+steel+troops+movie' },
+      { title: '🎬 Doraemon: Stand By Me', url: 'https://www.youtube.com/results?search_query=doraemon+stand+by+me' },
+      { title: '🎬 Shinchan: Adventures in Henderland', url: 'https://www.youtube.com/results?search_query=shinchan+henderland+movie' }
+    ];
 
     function renderCategory(catKey) {
       currentCategory = catKey;
-      const grid = document.getElementById('product-grid');
-      const bannerTitle = document.getElementById('category-banner-title');
-      const bannerSub = document.getElementById('category-banner-sub');
-      const moviesPanel = document.getElementById('movies-panel');
-      const lokiShowcase = document.getElementById('loki-gym-showcase');
+      const data = catalogData[catKey] || catalogData.home;
 
-      if (!grid) return;
+      const titleEl = document.getElementById('category-banner-title');
+      const subEl = document.getElementById('category-banner-sub');
+      const lokiEl = document.getElementById('loki-gym-showcase');
+      const moviesEl = document.getElementById('movies-panel');
+      const moviesListEl = document.getElementById('movie-links-list');
+      const gridEl = document.getElementById('product-grid');
 
-      const banners = {
-        home: ['🔥 TODAY’S UXPECTED DISASTERS', 'Every button lies, every price mutates, and delivery goes straight to your Mind.'],
-        fashion: ['👗 FASHION -> ⚡ CURSED ELECTRONICS!', 'After surviving Hulk’s makeup tutorial, enjoy hazardous electronics!'],
-        electronics: ['📱 ELECTRONICS -> 🚼 CHILD TROLLEYS!', 'Need a laptop? Enjoy square-wheeled toddler trolleys instead.'],
-        beauty: ['💄 BEAUTY PRODUCTS -> 📚 CURSED BOOKS!', 'Forget moisturizer—read 400 blank pages of Doomsday dread!'],
-        appliances: ['🧺 HOME APPLIANCES -> ⛓️ JAIL GEAR + SHINCHAN & DORAEMON MOVIES!', 'Locked up in style with Shinchan & Doraemon links below!'],
-        sports: ['⚽ SPORTS -> 🏀 THANOS -> 🏜️ DROUGHT -> 🛋️ FURNITURE!', 'After Thanos flexed and dried out the planet, buy cactus furniture!'],
-        gymlovers: ['💪 GYM LOVERS -> 👑 MUSCULAR LOKI HOLDING THE MULTIVERSE!', 'Spot Buff Loki on the Citadel Throne while he deadlifts every timeline branch!']
-      };
+      if (titleEl) titleEl.textContent = data.title;
+      if (subEl) subEl.textContent = data.sub;
 
-      const [title, sub] = banners[catKey] || banners.home;
-      if (bannerTitle) bannerTitle.textContent = title;
-      if (bannerSub) bannerSub.textContent = sub;
-
-      // Toggle Muscular Loki Throne Showcase for "Gym Lovers"
-      if (lokiShowcase) {
-        if (catKey === 'gymlovers') {
-          lokiShowcase.classList.remove('hidden');
+      if (lokiEl) {
+        if (data.showLoki) {
+          lokiEl.classList.remove('hidden');
         } else {
-          lokiShowcase.classList.add('hidden');
+          lokiEl.classList.add('hidden');
         }
       }
 
-      // Toggle Shinchan & Doraemon Movie Links for "Home Appliances"
-      if (moviesPanel) {
-        if (catKey === 'appliances') {
-          moviesPanel.classList.remove('hidden');
-          const movieList = document.getElementById('movie-links-list');
-          if (movieList) {
-            movieList.innerHTML = cartoonMovies.map((m, idx) => `
-              <button
-                type="button"
-                onclick="openMoviePlayer(${idx})"
-                class="w-full text-left bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-black p-3 rounded-2xl border-2 border-white shadow flex items-center justify-between gap-2 transition">
-                <span>🎬 ${m.title}</span>
-                <span class="bg-red-600 text-white text-xs px-2.5 py-1 rounded-full shrink-0">WATCH ▶</span>
-              </button>
-            `).join('');
-          }
+      if (moviesEl && moviesListEl) {
+        if (data.showMovies) {
+          moviesEl.classList.remove('hidden');
+          moviesListEl.innerHTML = movieLinksData
+            .map(
+              (m) => `
+              <a href="${m.url}" target="_blank" rel="noopener noreferrer" class="bg-emerald-950 hover:bg-emerald-800 border-2 border-yellow-400 rounded-2xl p-3 text-xs sm:text-sm font-black text-yellow-300 flex items-center justify-between">
+                <span>${m.title}</span>
+                <span class="underline">WATCH →</span>
+              </a>
+            `
+            )
+            .join('');
         } else {
-          moviesPanel.classList.add('hidden');
+          moviesEl.classList.add('hidden');
         }
       }
 
-      const items = storeCatalog[catKey] || storeCatalog.home;
-      grid.innerHTML = items.map((item) => `
-        <div class="doom-card bg-slate-900/95 rounded-3xl border-2 border-emerald-500 hover:border-yellow-400 p-5 shadow-xl flex flex-col justify-between transition transform hover:-translate-y-1">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="bg-emerald-600 text-white text-[10px] font-doom font-black px-2.5 py-1 rounded-full">${item.badge}</span>
-              <span class="text-[11px] font-bold text-yellow-300">${item.tag}</span>
-            </div>
-            <div class="h-28 bg-black/60 rounded-2xl flex items-center justify-center text-6xl mb-4 border border-dashed border-emerald-500/60">
-              ${item.emoji}
-            </div>
-            <h3 class="text-base font-black text-white leading-snug mb-1">${item.title}</h3>
-            <p class="text-xs font-semibold text-emerald-200 mb-3">${item.subtitle}</p>
-            ${item.bookExcerpt ? `
-              <button
-                type="button"
-                onclick="openBookPreview('${item.title.replace(/'/g, "\\'")}', '${item.bookExcerpt.replace(/'/g, "\\'")}')"
-                class="w-full mb-3 bg-yellow-400/20 hover:bg-yellow-400/30 text-yellow-300 font-black text-xs py-2 px-3 rounded-xl border border-yellow-400">
-                📖 Open Book Link & Read Chapter 1
-              </button>
-            ` : ''}
-          </div>
-          <div>
-            <div class="flex items-baseline gap-2 mb-3">
-              <span class="text-2xl font-black text-yellow-400">${item.price}</span>
-              <span class="text-xs line-through text-slate-400 font-bold">${item.mrp}</span>
-            </div>
-            <div class="grid grid-cols-2 gap-2">
-              <button
-                type="button"
-                onclick="addToCursedCart('${item.id}')"
-                class="bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs py-2.5 px-2 rounded-2xl border border-yellow-300 shadow">
-                + Add Regret
-              </button>
-              <button
-                type="button"
-                onclick="instantRegretBuy('${item.id}')"
-                class="bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-black text-xs py-2.5 px-2 rounded-2xl border border-white shadow">
-                ⚡ Buy Now
-              </button>
-            </div>
-          </div>
-        </div>
-      `).join('');
+      if (gridEl) {
+        gridEl.innerHTML = data.items
+          .map((item, idx) => {
+            const mutatedPrice = item.price + totalClicks * 17;
+            const previewBtn = item.bookPreview
+              ? `<button type="button" onclick="openBookPreview(${idx})" class="w-full mb-2 bg-purple-700 hover:bg-purple-600 text-yellow-200 font-black text-xs py-2 rounded-xl border border-yellow-300">📖 Read Cursed Book Preview</button>`
+              : '';
+            return `
+              <div class="doom-card bg-slate-950/95 border-4 border-emerald-500 rounded-3xl p-4 shadow-xl flex flex-col justify-between transition-all duration-300">
+                <div>
+                  <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="block mb-3 overflow-hidden rounded-2xl border-2 border-yellow-400/70">
+                    ${getProductArtworkSvg(item.art)}
+                  </a>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span class="text-[10px] font-doom font-black bg-emerald-900 text-emerald-200 px-2.5 py-0.5 rounded-full border border-emerald-400">
+                      ${item.store}
+                    </span>
+                    <span class="text-[10px] font-black text-yellow-300">★ 0.4 (Doomed)</span>
+                  </div>
+                  <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="block font-black text-sm sm:text-base text-white hover:text-yellow-300 underline mb-1">
+                    ${item.name}
+                  </a>
+                  <p class="text-xs text-emerald-200/90 mb-3">${item.desc}</p>
+                </div>
+
+                <div>
+                  <div class="flex items-baseline gap-2 mb-3">
+                    <span class="font-doom text-lg sm:text-xl font-black text-yellow-300">₹${mutatedPrice.toLocaleString('en-IN')}</span>
+                    <span class="text-[10px] line-through text-red-400">₹${(mutatedPrice * 2).toLocaleString('en-IN')}</span>
+                  </div>
+                  ${previewBtn}
+                  <div class="grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      onclick="addToCursedCart('${item.name.replace(/'/g, "\\'")}', ${mutatedPrice})"
+                      class="bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs py-2.5 px-2 rounded-xl border border-yellow-300">
+                      + Cursed Cart
+                    </button>
+                    <a
+                      href="${item.url}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-black text-xs py-2.5 px-2 rounded-xl border border-white text-center">
+                      ⚡ Buy
+                    </a>
+                  </div>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+      }
+    }
+
+    function openBookPreview(idx) {
+      const data = catalogData[currentCategory];
+      if (!data || !data.items[idx]) return;
+      showGenericModal(data.items[idx].name, data.items[idx].bookPreview);
     }
 
     // =========================================================================
-    // 12. INTERSTITIALS: HULK FOUNDATION JUMPSCARE & THANOS IN SPORTS GEAR
+    // 11. CURSED CART, FEELINGS, SEARCH, SPIN WHEEL & VIRUS -> DIAPERS FLOW
     // =========================================================================
-    function triggerHulkFoundationJumpscare(callback) {
-      const overlay = document.getElementById('jumpscare-overlay');
-      if (!overlay) {
-        if (callback) callback();
-        return;
-      }
-      overlay.classList.remove('hidden');
-      overlay.classList.add('flex');
-      playJumpscareShriek();
-
-      clearTimeout(jumpscareTimeout);
-      jumpscareTimeout = setTimeout(() => {
-        overlay.classList.add('hidden');
-        overlay.classList.remove('flex');
-        if (callback) callback();
-      }, 2000);
-    }
-
-    function triggerThanosSportsPopup(callback) {
-      const overlay = document.getElementById('thanos-sports-overlay');
-      if (!overlay) {
-        if (callback) callback();
-        return;
-      }
-      overlay.classList.remove('hidden');
-      overlay.classList.add('flex');
-      playDoomTwoFingerBlockSound();
-
-      clearTimeout(thanosTimeout);
-      thanosTimeout = setTimeout(() => {
-        overlay.classList.add('hidden');
-        overlay.classList.remove('flex');
-        if (callback) callback();
-      }, 2200);
-    }
-
-    function triggerCartoonTakeover(callback) {
-      const overlay = document.getElementById('cartoon-overlay');
-      if (!overlay) {
-        if (callback) callback();
-        return;
-      }
-      overlay.classList.remove('hidden');
-      overlay.classList.add('flex');
-
-      clearTimeout(cartoonTimeout);
-      cartoonTimeout = setTimeout(() => {
-        overlay.classList.add('hidden');
-        overlay.classList.remove('flex');
-        if (callback) callback();
-      }, 1700);
-    }
-
-    function triggerDroughtImages(callback) {
-      const overlay = document.getElementById('drought-overlay');
-      if (!overlay) {
-        if (callback) callback();
-        return;
-      }
-      overlay.classList.remove('hidden');
-      overlay.classList.add('flex');
-
-      clearTimeout(droughtTimeout);
-      droughtTimeout = setTimeout(() => {
-        overlay.classList.add('hidden');
-        overlay.classList.remove('flex');
-        if (callback) callback();
-      }, 1700);
-    }
-
-    // =========================================================================
-    // 13. CART, SEARCH, FEELINGS, MOVIES, & VIRUS/BREACH/DIAPERS FLOW
-    // =========================================================================
-    function findItemById(id) {
-      for (const list of Object.values(storeCatalog)) {
-        const found = list.find((item) => item.id === id);
-        if (found) return found;
-      }
-      return null;
-    }
-
-    function addToCursedCart(id) {
-      requireCaptcha(() => {
-        const item = findItemById(id);
-        if (!item) return;
-        cursedCart.push(item);
-        const countEl = document.getElementById('cart-count');
-        if (countEl) countEl.textContent = cursedCart.length;
-        showToast(`🛒 Added "${item.title}" to your Mind Cart!`);
-      });
-    }
-
-    function instantRegretBuy(id) {
-      requireCaptcha(() => {
-        const item = findItemById(id);
-        if (!item) return;
-        showModal(
-          '⚡ TELEPATHIC DOOMSDAY ORDER CONFIRMED!',
-          `Your order for "${item.title}" (${item.price}) has been beamed directly to your Mind. Doctor Doom forbids refunds.`
-        );
-      });
+    function addToCursedCart(name, price) {
+      cursedCartItems.push({ name, price });
+      cursedCartItems.push({ name: 'Mandatory Latverian Breathing Tax', price: 4999 });
+      const countEl = document.getElementById('cart-count');
+      if (countEl) countEl.textContent = String(cursedCartItems.length);
+      showToast(`🛒 Added "${name}" + ₹4,999 Breathing Tax!`);
     }
 
     function openCursedCart() {
-      requireCaptcha(() => {
-        if (cursedCart.length === 0) {
-          showModal('🛒 Your Regret Cart is Empty!', 'We automatically added 3 cursed bricks to your Mind Cart anyway.');
-          return;
-        }
-        const summary = cursedCart.map((c, i) => `${i + 1}. ${c.title} (${c.price})`).join('\n');
-        showModal('🛒 Your Mind Cart Items', `${summary}\n\nDelivery Address: Mind (Earth-616)`);
-      });
-    }
-
-    function openFakeSearchResults() {
-      requireCaptcha(() => {
-        const input = document.getElementById('search-input');
-        const q = input && input.value.trim() ? input.value.trim() : 'Sanity';
-        showModal(`🔍 0 Results for "${q}"`, 'Victor Von Doom deleted your search query. Showing Cursed Electronics instead!');
-        renderCategory('fashion');
-      });
+      if (cursedCartItems.length === 0) {
+        showGenericModal(
+          '🛒 YOUR CURSED CART (0 ITEMS)',
+          'Your cart is empty, yet you still owe Doctor Doom ₹12,500 in window-shopping taxes.'
+        );
+        return;
+      }
+      const total = cursedCartItems.reduce((sum, item) => sum + item.price, 0);
+      const lines = cursedCartItems.map((it, i) => `${i + 1}. ${it.name} — ₹${it.price.toLocaleString('en-IN')}`).join('\n');
+      showGenericModal(
+        `🛒 CURSED CART (${cursedCartItems.length} ITEMS)`,
+        `${lines}\n\nTOTAL DUE TO DOOM: ₹${total.toLocaleString('en-IN')}\n(Checkout disabled until Earth-616 collapses.)`
+      );
     }
 
     function updateUserFeeling() {
-      const feelings = [
-        'Doomed 😵',
-        'Spotted by Hulk 💄',
-        'Lifting Timelines 💪',
-        'Trapped in Earth-616 ⛓️',
-        'Needs Diapers Urgently 🧷'
-      ];
-      const badge = document.getElementById('user-feeling');
-      if (!badge) return;
-      const next = feelings[(feelings.indexOf(badge.textContent) + 1) % feelings.length];
-      badge.textContent = next;
-      showToast(`🧠 Feeling updated to: ${next}`);
+      feelingIndex = (feelingIndex + 1) % feelingsList.length;
+      const el = document.getElementById('user-feeling');
+      if (el) el.textContent = feelingsList[feelingIndex];
+      showToast(`🧠 Feeling updated to: ${feelingsList[feelingIndex]}`);
     }
 
-    function openBookPreview(title, excerpt) {
-      showModal(`📖 ${title}`, excerpt);
-    }
-
-    function openMoviePlayer(idx) {
-      const m = cartoonMovies[idx] || cartoonMovies[0];
-      showModal(`🎬 NOW STREAMING: ${m.title}`, `${m.desc}\n\n[Streaming at 144p inside Latveria Cell Block 4...]`);
+    function openFakeSearchResults() {
+      const input = document.getElementById('search-input');
+      const query = input && input.value.trim() ? input.value.trim() : 'Sanity';
+      showGenericModal(
+        `🔍 SEARCH RESULTS FOR "${query.toUpperCase()}"`,
+        `0 results found for "${query}".\n\nDid you mean:\n• Crushing Multiverse Regret\n• 40kg CRT Monitor Wristwatch\n• Instant Data Breach?`
+      );
     }
 
     function openCursedSpinWheel() {
-      requireCaptcha(() => {
-        const prizes = [
-          '🎉 YOU WON: +25% Multiverse Incursion Tax on All Items!',
-          '🎉 YOU WON: Free Delivery Straight to Your Subconscious Mind!',
-          '🎉 YOU WON: Mandatory Spot-Duty for Muscular Loki!'
-        ];
-        showModal('🎡 WHEEL OF DOOMSDAY MISFORTUNE', prizes[Math.floor(Math.random() * prizes.length)]);
-      });
+      const prizes = [
+        '🎉 YOU WON: +₹50,000 Extra Convenience Fee!',
+        '🎉 YOU WON: Free Delivery Straight to Your Regrets!',
+        '🎉 YOU WON: 0.0001% Off Your Next Brick!',
+        '🎉 YOU WON: Doctor Doom’s Eternal Disappointment!'
+      ];
+      const win = prizes[Math.floor(Math.random() * prizes.length)];
+      showGenericModal('🎡 WHEEL OF DOOM RESULT', win);
     }
 
     function triggerVirusIntervention(sourceLabel) {
-      playVirusAlarm();
+      stopCategoryYoutubeSong();
+      startPoliceSiren();
+      const srcEl = document.getElementById('virus-trigger-source');
       const modal = document.getElementById('virus-modal');
-      const src = document.getElementById('virus-trigger-source');
-      if (src) src.textContent = sourceLabel;
+      if (srcEl) srcEl.textContent = sourceLabel;
       if (modal) {
         modal.classList.remove('hidden');
         modal.classList.add('flex');
       }
-      clearTimeout(virusRedirectTimer);
-      virusRedirectTimer = setTimeout(() => {
-        proceedToDataBreach();
-      }, 2600);
     }
 
     function proceedToDataBreach() {
-      clearTimeout(virusRedirectTimer);
-      const modal = document.getElementById('virus-modal');
-      if (modal) {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
+      const virusModal = document.getElementById('virus-modal');
+      const breachStage = document.getElementById('stage-breach');
+      if (virusModal) {
+        virusModal.classList.add('hidden');
+        virusModal.classList.remove('flex');
       }
-      document.getElementById('stage-store').classList.add('hidden');
-      const breach = document.getElementById('stage-breach');
-      if (breach) {
-        breach.classList.remove('hidden');
-        breach.classList.add('flex');
+      if (breachStage) {
+        breachStage.classList.remove('hidden');
+        breachStage.classList.add('flex');
       }
-      playVirusAlarm();
     }
 
     function goToDiaperSalvation() {
-      const breach = document.getElementById('stage-breach');
-      if (breach) {
-        breach.classList.add('hidden');
-        breach.classList.remove('flex');
+      stopPoliceSiren();
+      const breachStage = document.getElementById('stage-breach');
+      const diaperStage = document.getElementById('stage-diapers');
+      if (breachStage) {
+        breachStage.classList.add('hidden');
+        breachStage.classList.remove('flex');
       }
-      const diapers = document.getElementById('stage-diapers');
-      if (diapers) {
-        diapers.classList.remove('hidden');
-        diapers.classList.add('flex');
-      }
-      showToast('🧷 Emergency Diaper Firewall Deployed!');
-    }
-
-    function showToast(msg) {
-      const box = document.getElementById('toast-box');
-      if (!box) return;
-      box.textContent = msg;
-      box.classList.remove('hidden');
-      clearTimeout(box._t);
-      box._t = setTimeout(() => box.classList.add('hidden'), 2800);
-    }
-
-    function showModal(title, body) {
-      const m = document.getElementById('generic-modal');
-      const t = document.getElementById('generic-modal-title');
-      const b = document.getElementById('generic-modal-body');
-      if (!m || !t || !b) return;
-      t.textContent = title;
-      b.textContent = body;
-      m.classList.remove('hidden');
-      m.classList.add('flex');
-    }
-
-    function closeGenericModal() {
-      const m = document.getElementById('generic-modal');
-      if (m) {
-        m.classList.add('hidden');
-        m.classList.remove('flex');
+      if (diaperStage) {
+        diaperStage.classList.remove('hidden');
+        diaperStage.classList.add('flex');
       }
     }
 
-    function startSubconsciousNotifications() {
-      clearInterval(subconsciousInterval);
-      const alerts = [
-        '👁️ Doom Surveillance: Do not attempt to close this tab.',
-        '🧠 Mind Delivery Update: Your order of "Existential Regret" is out for delivery!',
-        '💪 Gym Lovers Alert: Muscular Loki is still holding all 14,000,605 timeline branches!'
-      ];
-      let idx = 0;
-      subconsciousInterval = setInterval(() => {
-        const store = document.getElementById('stage-store');
-        if (store && !store.classList.contains('hidden')) {
-          showToast(alerts[idx % alerts.length]);
-          idx += 1;
-        }
-      }, 14000);
-    }
-
-    // =========================================================================
-    // 14. FULL RESET BACK TO FIRST PAGE (RESTORES GRUMPY CAT "NO." STICKER)
-    // =========================================================================
     function resetEntireDemo() {
-      clearInterval(subconsciousInterval);
-      clearInterval(noRoamInterval);
-      clearTimeout(noRoamTimeout);
-      clearInterval(waterBtnDodgeInterval);
-      clearTimeout(jumpscareTimeout);
-      clearTimeout(thanosTimeout);
-      clearTimeout(cartoonTimeout);
-      clearTimeout(droughtTimeout);
-      clearTimeout(virusRedirectTimer);
-      clearTimeout(doomReturnTimer);
-      clearTimeout(gauntletPremiumHideTimer);
-      otpTimers.forEach((t) => clearTimeout(t));
-      otpTimers = [];
-      stopContinuousOtpSoundMix();
-      closeScarletWitchPremium();
-
-      isNoRoaming = false;
-      waterRound = 1;
-      waterLevel = 0;
-      isTankPausedForTired = false;
-      cursedCart = [];
-      captchaAttempts = 0;
-      captchaTotalClicks = 0;
-
+      stopPoliceSiren();
+      stopCategoryYoutubeSong();
+      cursedCartItems = [];
       const countEl = document.getElementById('cart-count');
       if (countEl) countEl.textContent = '0';
 
-      // Restore original Grumpy Cat "NO." sticker & dodge behavior
-      const noBtn = document.getElementById('btn-no-meme');
-      if (noBtn && originalNoButtonHTML) {
-        noBtn.innerHTML = originalNoButtonHTML;
-        noBtn.className = originalNoButtonClass;
-        noBtn.style.transform = 'rotate(3deg)';
-        noBtn.onmouseover = () => dodgeNoButton();
-        noBtn.onclick = () => handleNoClick();
-      }
-
-      ['stage-otp', 'stage-kang', 'stage-scarlet-witch', 'stage-water', 'stage-store', 'stage-doom-intercept', 'stage-breach', 'stage-diapers', 'captcha-modal', 'virus-modal', 'generic-modal'].forEach((id) => {
+      ['stage-diapers', 'stage-breach', 'stage-store', 'stage-water', 'stage-otp', 'stage-kang'].forEach((id) => {
         const el = document.getElementById(id);
         if (el) {
           el.classList.add('hidden');
@@ -3161,22 +3056,48 @@
       const entry = document.getElementById('stage-entry');
       if (entry) {
         entry.classList.remove('hidden');
-        entry.classList.add('flex');
       }
     }
 
-    // =========================================================================
-    // 15. INITIALIZE ON WINDOW LOAD
-    // =========================================================================
-    window.addEventListener('load', () => {
-      const noBtn = document.getElementById('btn-no-meme');
-      if (noBtn) {
-        originalNoButtonHTML = noBtn.innerHTML;
-        originalNoButtonClass = noBtn.className;
+    function showGenericModal(title, body) {
+      const modal = document.getElementById('generic-modal');
+      const tEl = document.getElementById('generic-modal-title');
+      const bEl = document.getElementById('generic-modal-body');
+      if (tEl) tEl.textContent = title;
+      if (bEl) bEl.textContent = body;
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
       }
-      startAutoThemeCycle();
+    }
+
+    function closeGenericModal() {
+      const modal = document.getElementById('generic-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3200);
+    }
+
+    // =========================================================================
+    // 12. INITIALIZE ON WINDOW LOAD
+    // =========================================================================
+    window.onload = function () {
+      startTwoSecondPatternCycler();
       startInfinityGauntletWatch();
-    });
+    };
   </script>
 </body>
 </html>
