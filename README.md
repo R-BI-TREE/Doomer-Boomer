@@ -48,11 +48,11 @@
 
 
 
-<!-- Primary Action Buttons (Replace Placeholders Below) -->
+<!-- Primary Action Buttons -->
 
 <p>
 
-<a href="PASTE_YOUR_LIVE_WEBSITE_URL_HERE" target="_blank">
+<a href="https://flipzone-doomv.netlify.app/" target="_blank">
 
 <img src="https://img.shields.io/badge/%F0%9F%9A%80_OPEN_LIVE_SITE-10B981?style=for-the-badge&logoColor=white" alt="Open Live Website" />
 
@@ -60,17 +60,9 @@
 
 &nbsp;
 
-<a href="PASTE_YOUR_GITHUB_REPO_URL_HERE" target="_blank">
+<a href="https://github.com/hargunsingh-23" target="_blank">
 
-<img src="https://img.shields.io/badge/%F0%9F%93%82_GITHUB_REPO-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
-
-</a>
-
-&nbsp;
-
-<a href="PASTE_YOUR_DEMO_VIDEO_URL_HERE" target="_blank">
-
-<img src="https://img.shields.io/badge/%F0%9F%8E%AC_WATCH_DEMO-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo Video" />
+<img src="https://img.shields.io/badge/%F0%9F%91%A4_GITHUB_PROFILE-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
 
 </a>
 
@@ -108,10 +100,6 @@
 
 
 
-<p><em>Paste your working project URLs in place of the placeholders below:</em></p>
-
-
-
 <table>
 
 <thead>
@@ -120,7 +108,7 @@
 
 <th align="left">Resource</th>
 
-<th align="left">URL Placeholder</th>
+<th align="left">URL</th>
 
 <th align="center">Badge</th>
 
@@ -134,7 +122,7 @@
 
 <td><strong>🌐 Live Website</strong></td>
 
-<td><a href="PASTE_YOUR_LIVE_WEBSITE_URL_HERE" target="_blank"><code>PASTE_YOUR_LIVE_WEBSITE_URL_HERE</code></a></td>
+<td><a href="https://flipzone-doomv.netlify.app/" target="_blank"><code>https://flipzone-doomv.netlify.app/</code></a></td>
 
 <td align="center"><img src="https://img.shields.io/badge/Status-Live-10B981?style=flat-square" alt="Live" /></td>
 
@@ -142,31 +130,11 @@
 
 <tr>
 
-<td><strong>📦 GitHub Repository</strong></td>
+<td><strong>👤 Creator GitHub Profile</strong></td>
 
-<td><a href="PASTE_YOUR_GITHUB_REPO_URL_HERE" target="_blank"><code>PASTE_YOUR_GITHUB_REPO_URL_HERE</code></a></td>
+<td><a href="https://github.com/hargunsingh-23" target="_blank"><code>https://github.com/hargunsingh-23</code></a></td>
 
-<td align="center"><img src="https://img.shields.io/badge/Code-Public-3B82F6?style=flat-square" alt="Code" /></td>
-
-</tr>
-
-<tr>
-
-<td><strong>🎬 Demo / Walkthrough Video</strong></td>
-
-<td><a href="PASTE_YOUR_DEMO_VIDEO_URL_HERE" target="_blank"><code>PASTE_YOUR_DEMO_VIDEO_URL_HERE</code></a></td>
-
-<td align="center"><img src="https://img.shields.io/badge/Video-Demo-EF4444?style=flat-square" alt="Video" /></td>
-
-</tr>
-
-<tr>
-
-<td><strong>👤 Creator Profile / Portfolio</strong></td>
-
-<td><a href="PASTE_YOUR_GITHUB_PROFILE_URL_HERE" target="_blank"><code>PASTE_YOUR_GITHUB_PROFILE_URL_HERE</code></a></td>
-
-<td align="center"><img src="https://img.shields.io/badge/Author-Earth--616-EAB308?style=flat-square" alt="Author" /></td>
+<td align="center"><img src="https://img.shields.io/badge/Author-hargunsingh--23-EAB308?style=flat-square" alt="Author" /></td>
 
 </tr>
 
@@ -688,25 +656,17 @@
 
 
 
-<p>No <code>npm install</code> or build step required! Just clone the repo and run it over a local HTTP server (recommended so audio &amp; embeds work seamlessly):</p>
+<p>Visit the live app at <a href="https://flipzone-doomv.netlify.app/" target="_blank"><strong>https://flipzone-doomv.netlify.app/</strong></a> or run it locally with zero build tools:</p>
 
 
 
-<pre><code># 1. Clone the repository
-
-git clone PASTE_YOUR_GITHUB_REPO_URL_HERE
-
-cd flipzone-avengers-doomsday
-
-
-
-# 2. Start a local server (Python 3)
+<pre><code># 1. Start a local server in the project folder (Python 3)
 
 python -m http.server 8000
 
 
 
-# 3. Open in your browser
+# 2. Open in your browser
 
 # http://localhost:8000</code></pre>
 
@@ -752,7 +712,7 @@ python -m http.server 8000
 
 <p>
 
-Released under the <a href="LICENSE"><strong>MIT License</strong></a>.<br />
+Created by <a href="https://github.com/hargunsingh-23" target="_blank"><strong>@hargunsingh-23</strong></a> • Released under the <a href="LICENSE"><strong>MIT License</strong></a>.<br />
 
 <sub>FlipZone.in is a non-commercial, fan-made anti-UX satire project. All Marvel character references, brand names, and songs belong to their respective owners.</sub>
 
